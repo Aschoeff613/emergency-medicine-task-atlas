@@ -1,0 +1,3251 @@
+<!doctype html>
+<html lang="en" data-visualize-standalone>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/charts/; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Emergency Medicine Task Atlas</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+
+</head>
+<body>
+<iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="Emergency Medicine Task Atlas" data-srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/charts/; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;Emergency Medicine Task Atlas&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --card: color-mix(in oklab, var(--foreground) 5%, var(--background));
+  --card-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(26 28 31 / 49.4%), rgb(255 255 255 / 49.8%))
+  );
+  --accent: var(
+    --color-background-info,
+    light-dark(rgb(229 242 255), rgb(13 39 63))
+  );
+  --accent-foreground: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --destructive: var(
+    --color-text-warning,
+    light-dark(rgb(226 85 7), rgb(255 133 73))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 16px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --orange: light-dark(rgb(226 85 7), rgb(251 106 34));
+  --green: light-dark(rgb(0 162 64), rgb(64 201 119));
+  --red: light-dark(rgb(224 46 42), rgb(255 103 100));
+  --purple: light-dark(rgb(146 79 247), rgb(173 123 249));
+  --yellow: light-dark(rgb(255 195 0), rgb(255 210 64));
+  --viz-series-1: light-dark(rgb(51 156 255), rgb(131 195 255));
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans:
+    -apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;,
+    Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;,
+    &quot;Segoe UI Symbol&quot;;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --icon-size: 16px;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius: var(--border-radius-lg, 8px);
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 2);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Keep the floating Page header&#x27;s clearance inside the scrolling document. */
+html[data-visualize-page-header] {
+  padding-block-start: var(--page-header-clearance);
+  scroll-padding-block-start: var(--page-header-clearance);
+}
+
+html[data-visualize-page-inline-inset] &gt; body {
+  padding-inline: var(--page-content-inline-inset);
+}
+
+html &gt; body {
+  /* Preserve MCP aliases for older inline renderers without creating :root cycles. */
+  --color-background-primary: var(
+    --background,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --color-text-primary: var(
+    --foreground,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --color-border-secondary: var(
+    --border,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+
+  margin: 0;
+  padding: var(--visualize-paint-gutter, 0px);
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  -webkit-font-smoothing: antialiased;
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-weight: var(--font-weight-normal);
+}
+
+.cursor-interaction {
+  cursor: var(--cursor-interaction, pointer);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+  text-underline-offset: 2px;
+  font-weight: inherit;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+.table {
+  font-family: var(--font-sans);
+}
+
+h1 {
+  font-size: calc(var(--font-size-base) * 1.5);
+  line-height: 1.3333333333;
+}
+
+h2 {
+  font-size: calc(var(--font-size-base) * 1.25);
+  line-height: 1.4;
+}
+h3 {
+  font-size: calc(var(--font-size-base) * 1.125);
+  line-height: 1.5555555556;
+}
+h4 {
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+}
+h5,
+h6 {
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+b,
+strong,
+th {
+  font-weight: 600;
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+pre,
+pre code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  color: var(--foreground);
+  font: inherit;
+  text-align: start;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: calc(var(--font-size-base) * 0.875);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-family: var(--font-sans);
+}
+
+.table :is(th, td) {
+  padding-block: 10px;
+  padding-inline: 0 24px;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+  border-bottom-color: color-mix(in srgb, var(--foreground) 5%, transparent);
+}
+.table :is(th, td):not(:last-child) {
+  padding-inline-end: calc(var(--font-size-base) * 1.5);
+}
+
+.table-responsive &gt; .table :is(th, td) {
+  overflow-wrap: break-word;
+}
+
+.table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+.table :is(caption, thead th) {
+  font-weight: 600;
+}
+
+.table thead :is(th, td) {
+  border-bottom-color: var(--border-strong, var(--input));
+  padding-block: calc(var(--font-size-base) / 2);
+  line-height: var(--font-size-base);
+}
+
+.table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+.table tbody :is(th, td) {
+  padding-block: calc(var(--font-size-base) * 0.625);
+}
+
+.table.table-sm :is(th, td) {
+  padding-block: 8px;
+}
+
+.table.table-sm :is(th, td):not(:last-child) {
+  padding-inline-end: 16px;
+}
+
+.table :is(.text-end, [align=&quot;right&quot;]) {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(.text-center, [align=&quot;center&quot;]) {
+  text-align: center;
+}
+
+.table .text-nowrap {
+  white-space: nowrap;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: var(--corner-shape);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+.widget {
+  min-width: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  box-shadow: 0 0 0 0.5px var(--border-strong, var(--border));
+  color: var(--foreground);
+  background: var(--background);
+}
+
+#widget &gt; :not(.card, .widget, .progress) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+[data-codex-dashboard-annotation-hover],
+[data-codex-dashboard-annotation-hover] * {
+  cursor: var(--codex-dashboard-review-cursor, crosshair) !important;
+}
+
+@supports not (top: anchor(top)) {
+  [data-codex-dashboard-annotation-hover] {
+    outline: 2px dashed var(--blue) !important;
+    outline-offset: -2px;
+  }
+}
+
+[data-codex-dashboard-review-overlay]:popover-open,
+[data-codex-dashboard-note-marker] {
+  all: initial;
+}
+
+[data-dashboard-inspection=&quot;available&quot;]:not(:focus-visible) {
+  outline: none;
+}
+
+[data-dashboard-inspection=&quot;current&quot;],
+[data-codex-dashboard-review-overlay]:popover-open {
+  outline: 2px solid var(--blue);
+  outline-offset: min(
+    3px,
+    calc(var(--dashboard-gap, 16px) / 4),
+    calc(var(--visualize-paint-gutter, 5px) - 2px)
+  );
+}
+
+[data-codex-dashboard-review-overlay]:popover-open {
+  position: fixed;
+  position-anchor: auto;
+  left: anchor(left);
+  top: anchor(top);
+  width: anchor-size(width);
+  height: anchor-size(height);
+  position-visibility: anchors-visible;
+  pointer-events: none;
+  /* Annotation targets range from individual table cells to whole blocks. */
+  border-radius: min(var(--radius-2xl), 20%);
+  outline-style: dashed;
+}
+
+[data-codex-dashboard-note-marker] {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  transform: translate(-50%, -50%);
+  width: 26px;
+  height: 26px;
+  border-radius: 50% 50% 50% 3px;
+  background: var(--color-background-info-solid, var(--blue));
+  box-shadow:
+    0 0 0 1px white,
+    0 4px 8px -2px rgb(0 0 0 / 16%);
+}
+
+[data-codex-dashboard-note-marker]:enabled {
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+[data-codex-dashboard-note-marker]:enabled:is(:hover, :focus-visible) {
+  scale: 1.08;
+  transform-origin: bottom left;
+}
+
+[data-dashboard-direct-editing]
+  &gt; :is(experimental-dash-block, dash-block)::part(header) {
+  touch-action: auto;
+  user-select: auto;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  border: 1px solid var(--border);
+  corner-shape: var(--corner-shape);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+  font-family: var(--font-sans);
+  padding: 5px 12px;
+  border-color: color-mix(
+    in oklab,
+    light-dark(var(--primary-foreground), var(--foreground)) 5%,
+    transparent
+  );
+  border-radius: var(--radius-2xl);
+  color: light-dark(var(--primary-foreground), var(--foreground));
+  background: light-dark(var(--foreground), var(--popover));
+  box-shadow: 0 8px 18px rgb(15 23 42 / 20%);
+  letter-spacing: -0.15px;
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+  height: 1px;
+  margin-block: 6px;
+  border: 0;
+  background: var(--border);
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  margin-block: calc((var(--line-height-normal, 1.5em) - 8px) / 2);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+}
+
+.progress-bar:only-child {
+  border-radius: var(--radius-full);
+}
+
+.progress-bar {
+  height: 100%;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--viz-series-1);
+}
+
+.viz-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  color: color-mix(in srgb, var(--foreground) 40%, var(--muted-foreground));
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-family: var(--font-sans);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1;
+}
+
+small,
+.text-small {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+/* Match inline alignment without overriding a containing flex or grid layout. */
+.btn,
+.nav-link,
+.form-control,
+.form-select,
+.form-range,
+.form-check {
+  vertical-align: middle;
+}
+
+.btn,
+.nav-link {
+  --btn-size: calc(12px + 2 * var(--control-spacing, 12px));
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: inherit;
+  font-family: var(--font-sans);
+  height: fit-content;
+  min-height: var(--btn-size);
+  padding-inline: var(--control-spacing, 12px);
+  border-color: transparent;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.btn {
+  border-color: var(--border);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+}
+
+/* Codex Button size=&quot;compact&quot;; appearance stays with the button variant. */
+.btn-sm {
+  --btn-size: 24px;
+  padding-inline: 8px;
+  font-size: calc(var(--font-size-base) * 12 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 12 / 16), 1px);
+  line-height: 16px;
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover {
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-link:not(:disabled):not([aria-disabled=&quot;true&quot;]):hover {
+  background: color-mix(in srgb, var(--foreground) 10%, transparent);
+}
+
+.btn-primary {
+  border-color: var(--border);
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: border-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: border-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--muted-foreground);
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-pills .nav-link {
+  min-width: 0;
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.nav-justified .nav-link {
+  flex: 1 1 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+/* Shared preview chrome; product styles stay inside each variant. */
+.viz-dotted-background {
+  background-image: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--foreground) 14%, transparent) 0.8px,
+    transparent 0.8px
+  );
+  background-position: center;
+  background-size: 16px 16px;
+}
+
+.viz-carousel {
+  position: relative;
+  min-width: 0;
+}
+
+.viz-carousel:has(&gt; .viz-carousel-controls) {
+  min-height: calc(60px + var(--viz-carousel-picker-height, 0px));
+  padding-bottom: 60px;
+}
+
+.viz-carousel &gt; [data-variant][hidden] {
+  display: none !important;
+}
+
+.viz-carousel &gt; [data-variant] {
+  isolation: isolate;
+}
+
+.viz-carousel-controls {
+  --viz-carousel-hover: light-dark(
+    color-mix(in srgb, var(--foreground) 5.4%, transparent),
+    color-mix(in srgb, var(--foreground) 7.8%, transparent)
+  );
+  position: absolute;
+  z-index: 2;
+  bottom: 8px;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  /* Leave room for the host&#x27;s design-controls launcher at the trailing edge. */
+  max-width: calc(100% - 96px);
+  align-items: center;
+  gap: 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+  /* Match the settings dropdown chrome independently of the content font size. */
+  font-size: 13px;
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+  transform: translateX(-50%);
+  user-select: none;
+}
+
+/* Keep authored mockup button styles out of the shared carousel chrome. */
+.viz-carousel-controls button,
+.viz-carousel-picker &gt; summary {
+  display: flex !important;
+  height: auto !important;
+  min-height: 30px;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px;
+  padding: 0 6px !important;
+  -webkit-app-region: no-drag;
+  border: 0 !important;
+  border-radius: 14px !important;
+  color: inherit !important;
+  background: transparent !important;
+  font: inherit !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-picker &gt; summary {
+  position: relative;
+  isolation: isolate;
+}
+
+.viz-carousel-controls &gt; button {
+  --icon-size: 16px;
+  width: 30px !important;
+  padding: 0 !important;
+}
+
+.viz-carousel-picker &gt; summary {
+  padding-inline: 12px !important;
+}
+
+.viz-carousel-controls .viz-carousel-caret {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  margin: 0;
+  color: inherit;
+  transform: rotate(180deg);
+}
+
+.viz-carousel-controls &gt; button &gt; svg,
+.viz-carousel-controls .viz-carousel-caret,
+.viz-carousel-count {
+  opacity: 0.5;
+}
+
+.viz-carousel-controls &gt; button::before,
+.viz-carousel-picker &gt; summary::before {
+  position: absolute;
+  z-index: -1;
+  inset: 3px;
+  border-radius: 12px;
+  content: &quot;&quot;;
+  pointer-events: none;
+}
+
+.viz-carousel-controls &gt; button:hover::before,
+.viz-carousel-picker &gt; summary:hover::before {
+  background: var(--viz-carousel-hover);
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-controls [data-lucide],
+.viz-carousel-controls .lucide {
+  flex-shrink: 0;
+}
+
+.viz-carousel-picker {
+  min-width: 0;
+}
+
+.viz-carousel-picker &gt; summary {
+  min-width: 0;
+  list-style: none;
+}
+
+.viz-carousel-picker &gt; summary::-webkit-details-marker {
+  display: none;
+}
+
+.viz-carousel-count {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.viz-carousel-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.viz-carousel-options {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 4px);
+  left: 0;
+  display: flex;
+  max-height: 240px;
+  flex-direction: column;
+  gap: 2px;
+  overflow: auto;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--background);
+  box-shadow: 0 4px 12px light-dark(rgb(0 0 0 / 6%), rgb(0 0 0 / 25%));
+}
+
+.viz-carousel-options &gt; button {
+  border-radius: max(0px, calc(var(--radius-lg) - 5px)) !important;
+  width: 100% !important;
+  min-height: 28px;
+  justify-content: flex-start !important;
+  padding: 4px 8px !important;
+  font-size: var(--font-size-small) !important;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.viz-carousel-options &gt; [aria-current=&quot;true&quot;],
+.viz-carousel-options &gt; button:hover {
+  background: var(--viz-carousel-hover) !important;
+}
+
+.btn:disabled,
+.nav-link:disabled,
+.nav-link[aria-disabled=&quot;true&quot;] {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding-inline: calc(4px + var(--control-spacing, 12px) / 2);
+  border-color: var(--input);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--popover) 96%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.4285714286;
+}
+.form-control:is(
+  [type=&quot;file&quot;],
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;],
+  [type=&quot;color&quot;]
+) {
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  line-height: 18px;
+}
+.form-control:is(
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;]
+) {
+  padding-inline: var(--control-spacing, 12px);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+  padding: 0;
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+  min-height: calc(10px + 2 * var(--control-spacing, 12px));
+  padding-inline: var(--control-spacing, 12px);
+  margin-inline-end: var(--control-spacing, 12px);
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: var(--corner-shape);
+}
+
+textarea.form-control {
+  height: auto;
+  resize: vertical;
+  min-height: 96px;
+  padding: 8px 10px;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: none;
+}
+.form-control:disabled {
+  color: var(--muted-foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  opacity: 1;
+}
+.form-control[aria-invalid=&quot;true&quot;] {
+  border-color: var(--red);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--red) 20%, transparent);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: fit-content;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  margin: 0;
+  /* The secondary icon role is 14px at compact density and 16px at web density. */
+  --icon-size: calc(10px + var(--control-spacing, 12px) / 2);
+  /* Settings dropdowns retain a 12px inset and a 4px text-to-chevron gap. */
+  padding: 0 calc(16px + var(--icon-size)) 0 12px;
+  outline: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(
+      45deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    ),
+    linear-gradient(
+      135deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    );
+  background-position:
+    calc(100% - 12px - var(--icon-size) / 2) 50%,
+    calc(100% - 12px - var(--icon-size) * 0.18) 50%;
+  background-repeat: no-repeat;
+  background-size: calc(var(--icon-size) * 0.32) calc(var(--icon-size) * 0.32);
+  cursor: var(--cursor-interaction, default);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.form-select :is(option, optgroup) {
+  color: var(--popover-foreground);
+  background-color: var(--popover);
+}
+
+.form-select :is(option, optgroup):disabled {
+  color: var(--muted-foreground);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.form-select:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+.form-select:disabled {
+  opacity: 0.4;
+}
+
+.form-check {
+  display: flex;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  corner-shape: round;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  width: calc(10px + var(--control-spacing, 12px) / 2);
+  height: calc(10px + var(--control-spacing, 12px) / 2);
+  border-color: var(--border-strong, var(--input));
+  border-radius: calc(var(--radius-sm) / 2);
+  background-color: transparent;
+  color: var(--foreground);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:is(:checked, :indeterminate) {
+  border-color: var(--border-strong, var(--input));
+  background-color: color-mix(in srgb, var(--popover) 96%, transparent);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+  background-color: var(--foreground);
+}
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:indeterminate::before {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 65%;
+  height: 6.65%;
+  margin: auto;
+  border-radius: var(--radius-full);
+  background: var(--foreground);
+  mask: none;
+  content: &quot;&quot;;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  border-radius: var(--radius-full);
+  width: 16px;
+  height: 16px;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--input);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 0;
+  background: radial-gradient(
+    circle,
+    var(--primary-foreground) 0 3px,
+    var(--foreground) 3px
+  );
+  box-shadow: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:focus-visible {
+  border-color: var(--ring);
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;radio&quot;]:disabled,
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;radio&quot;]:disabled
+  + .form-check-label {
+  opacity: 0.5;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+  border-color: #fff;
+  background: #fff;
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--blue);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+  outline: none;
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  accent-color: var(--primary);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  outline: none;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: transparent;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  margin-top: -9px;
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Outline the native track and thumb, preserving the larger input hit area. */
+.form-range:focus-visible::-webkit-slider-runnable-track {
+  outline: 2px auto Highlight;
+  outline-color: -webkit-focus-ring-color;
+}
+
+.form-range::-moz-range-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}
+
+.form-range:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed=&quot;true&quot;],
+  [aria-selected=&quot;true&quot;],
+  .is-selected
+) {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--blue);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline-offset: 2px;
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.viz-carousel-controls :is(button, summary):focus-visible {
+  outline: 2px solid var(--ring) !important;
+  outline-offset: 2px !important;
+}
+
+/* Web recipes are the default, including on renderers without inline style queries. */
+@supports (border-radius: if(style(--corner-shape: round): 1px; else: 2px)) {
+  /* Match the host&#x27;s proportional text-sm scale at every text preference. */
+  .tooltip,
+  .viz-badge,
+  .btn,
+  .nav-link,
+  .form-control,
+  .form-select {
+    font-size: if(
+      style(--corner-shape: round): round(
+          nearest,
+          calc(var(--font-size-base) * 14 / 16),
+          1px
+        );
+        else: round(nearest, calc(var(--font-size-base) * 13 / 14), 1px)
+    );
+  }
+
+  .btn-sm {
+    font-size: if(
+      style(--corner-shape: round): round(
+          nearest,
+          calc(var(--font-size-base) * 12 / 16),
+          1px
+        );
+        else: round(nearest, calc(var(--font-size-base) * 12 / 14), 1px)
+    );
+  }
+
+  .btn,
+  .nav-link,
+  .form-select {
+    border-radius: if(
+      style(--corner-shape: round): var(--radius-full); else: var(--radius-lg)
+    );
+  }
+
+  .form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+    border-radius: if(
+      style(--corner-shape: round): calc(var(--radius-sm) / 2);
+        else: calc(var(--radius-lg) * 0.4)
+    );
+  }
+
+  .tooltip {
+    font-weight: if(
+      style(--corner-shape: round): 600; else: var(--font-weight-normal)
+    );
+  }
+}
+
+@media (pointer: coarse) {
+  .viz-carousel:has(&gt; .viz-carousel-controls) {
+    min-height: calc(76px + var(--viz-carousel-picker-height, 0px));
+    padding-bottom: 76px;
+  }
+
+  .btn,
+  .nav-link,
+  .viz-carousel-controls button,
+  .viz-carousel-picker &gt; summary,
+  .form-control,
+  .form-select {
+    --btn-size: 44px;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+  .form-control:is(
+    [type=&quot;file&quot;],
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;week&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;color&quot;]
+  ) {
+    height: 44px;
+    min-height: 44px;
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+
+  .form-control[type=&quot;file&quot;]::file-selector-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .form-control-color[type=&quot;color&quot;] {
+    width: 44px;
+    height: 44px;
+  }
+
+  .form-control:is(
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;week&quot;]
+  ) {
+    min-width: 0;
+    max-width: 100%;
+    padding-block: 8px;
+  }
+
+  .form-check {
+    min-height: 44px;
+    padding-inline: 15px;
+  }
+
+  .form-check-input {
+    position: relative;
+  }
+
+  .form-check-input::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    content: &quot;&quot;;
+    transform: translate(-50%, -50%);
+  }
+
+  .form-check-label {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .form-range {
+    height: 44px;
+    touch-action: pan-y;
+  }
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+/* Model-authored chart rules can otherwise stretch icons after these styles load. */
+svg.lucide {
+  display: block;
+  width: var(--icon-size) !important;
+  height: var(--icon-size) !important;
+  flex: none;
+  margin: 0 !important;
+  stroke-width: 1.6;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html:where([data-visualize-live]) &gt; body {
+  line-height: var(--font-line-height-base);
+}
+
+:where(html[data-visualize-live]) table,
+:where(html[data-visualize-live]) .table {
+  font: inherit;
+}
+
+:where(html[data-visualize-live]) small,
+:where(html[data-visualize-live]) .text-small {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+:where(html[data-visualize-live]) .table thead :is(th, td) {
+  line-height: inherit;
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;script type=&quot;application/json&quot; id=&quot;codex-visualization-widget-state&quot;&gt;__CODEX_VISUALIZATION_WIDGET_STATE__&lt;/script&gt;
+&lt;script&gt;(() =&gt; {
+  const root = document.documentElement;
+  const mediaQuery = globalThis.matchMedia(&quot;(prefers-color-scheme: dark)&quot;);
+  const apply = Reflect.apply;
+  const isArray = Array.isArray;
+  const hasOwn = Object.hasOwn;
+  const parentWindow = globalThis.parent;
+  const stringify = JSON.stringify;
+  const parse = JSON.parse;
+  const encode = TextEncoder.prototype.encode.bind(new TextEncoder());
+  const initialStateElement = document.getElementById(
+    &quot;codex-visualization-widget-state&quot;,
+  );
+  const initialGlobals = parse(initialStateElement?.textContent ?? &quot;{}&quot;);
+  initialStateElement?.remove();
+  /** @type {Record&lt;string, unknown&gt; | null} */
+  let state = initialGlobals.widgetState ?? null;
+  const statePersistence = initialGlobals.statePersistence ?? &quot;none&quot;;
+  let nextStateRequestId = 0;
+  /** @type {Map&lt;number, { resolve: () =&gt; void; reject: (error: Error) =&gt; void; timeout: ReturnType&lt;typeof globalThis.setTimeout&gt;; serializedState: string }&gt;} */
+  const pendingStateWrites = new Map();
+  const persistenceError = () =&gt;
+    Object.assign(
+      new Error(&quot;The host could not persist the widget state update&quot;),
+      {
+        code: -32000,
+        data: { code: &quot;widget_state_persistence_failed&quot;, retryable: false },
+      },
+    );
+  /**
+   * @param {object} prototype
+   * @param {string} property
+   */
+  const getPrototypeGetter = (prototype, property) =&gt; {
+    // oxlint-disable-next-line typescript/unbound-method -- invoked through captured Reflect.apply
+    const getter = Object.getOwnPropertyDescriptor(prototype, property)?.get;
+    if (getter == null) {
+      throw new Error(`Missing ${property} getter`);
+    }
+    return getter;
+  };
+  const getMessageData = getPrototypeGetter(MessageEvent.prototype, &quot;data&quot;);
+  const getMessagePorts = getPrototypeGetter(MessageEvent.prototype, &quot;ports&quot;);
+  const getMessageSource = getPrototypeGetter(MessageEvent.prototype, &quot;source&quot;);
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const addHostMessageListener = MessagePort.prototype.addEventListener;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const postHostMessage = MessagePort.prototype.postMessage;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const startHostPort = MessagePort.prototype.start;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const stopMessagePropagation = Event.prototype.stopImmediatePropagation;
+  /** @type {MessagePort | null} */
+  let hostPort = null;
+  const postToHost = (type, payload) =&gt; {
+    if (hostPort != null) {
+      apply(postHostMessage, hostPort, [{ type, ...payload }]);
+    }
+  };
+  const openExternal = ({ href }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;open-external&quot;, { href });
+    }
+  };
+  const sendFollowUpMessage = ({ context, prompt, title }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;follow-up&quot;, { context, prompt, title });
+    }
+    return Promise.resolve();
+  };
+  /**
+   * @param {Record&lt;string, unknown&gt; | ((previous: Record&lt;string, unknown&gt; | null) =&gt; Record&lt;string, unknown&gt;)} next
+   * @returns {Promise&lt;void&gt;}
+   */
+  const setWidgetState = async (next) =&gt; {
+    const nextState = typeof next === &quot;function&quot; ? next(state) : next;
+    if (
+      nextState == null ||
+      typeof nextState !== &quot;object&quot; ||
+      isArray(nextState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const inputState = stringify(
+      nextState,
+      (_key, /** @type {unknown} */ value) =&gt; {
+        if (
+          typeof value === &quot;undefined&quot; ||
+          typeof value === &quot;function&quot; ||
+          typeof value === &quot;symbol&quot; ||
+          (typeof value === &quot;number&quot; &amp;&amp; !Number.isFinite(value))
+        ) {
+          throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+        }
+        return value;
+      },
+    );
+    const parsedState = parse(inputState);
+    if (
+      parsedState == null ||
+      typeof parsedState !== &quot;object&quot; ||
+      isArray(parsedState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const storedState = {
+      modelContent: null,
+      privateContent: null,
+      ...parsedState,
+    };
+    const serializedState = stringify(storedState);
+    if (encode(serializedState).length &gt; 16 * 1024) {
+      throw new TypeError(
+        &quot;Widget state must be a JSON object of at most 16 KiB&quot;,
+      );
+    }
+    if (
+      hasOwn(storedState, &quot;imageIds&quot;) &amp;&amp;
+      (!isArray(storedState.imageIds) ||
+        storedState.imageIds.some(
+          (/** @type {unknown} */ id) =&gt; typeof id !== &quot;string&quot;,
+        ))
+    ) {
+      throw new TypeError(&quot;Widget state imageIds must be an array of strings&quot;);
+    }
+    if (storedState.imageIds?.length &gt; 0) {
+      throw Object.assign(
+        new TypeError(&quot;Visualization state does not support image attachments&quot;),
+        { code: -32602, data: { code: &quot;images_unsupported&quot; } },
+      );
+    }
+    state = storedState;
+    globalThis.openai.widgetState = state;
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: { widgetState: state } },
+      }),
+    );
+    if (statePersistence === &quot;none&quot;) {
+      throw persistenceError();
+    }
+    const id = ++nextStateRequestId;
+    return new Promise((resolve, reject) =&gt; {
+      const timeout = globalThis.setTimeout(() =&gt; {
+        pendingStateWrites.delete(id);
+        reject(persistenceError());
+      }, 30_000);
+      pendingStateWrites.set(id, { resolve, reject, timeout, serializedState });
+      postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+    });
+  };
+  const bindingElement = document.getElementById(&quot;codex-visualization-bindings&quot;);
+  const mockElement = document.getElementById(&quot;codex-connector-mocks&quot;);
+  const fileElement = document.getElementById(&quot;codex-preview-files&quot;);
+  const connectorGlobals = {};
+  if (bindingElement != null || mockElement != null || fileElement != null) {
+    const bindings = parse(bindingElement?.textContent ?? &quot;{}&quot;);
+    bindingElement?.remove();
+    const values = new Map();
+    for (const [name, binding] of Object.entries(bindings)) {
+      if (binding.type === &quot;json&quot;) values.set(name, structuredClone(binding.value));
+    }
+    const pending = [bindings];
+    while (pending.length) {
+      const object = pending.pop();
+      Object.freeze(object);
+      for (const child of Object.values(object)) {
+        if (child !== null &amp;&amp; typeof child === &quot;object&quot;) pending.push(child);
+      }
+    }
+    const updates = [];
+    if (mockElement != null) {
+      const mocks = Object.entries(parse(mockElement.textContent));
+      mockElement.remove();
+      for (const [name, value] of mocks) {
+        values.set(name, value);
+        updates.push({ name, revision: 1, state: &quot;ready&quot;, value: { type: &quot;json&quot;, value } });
+      }
+    }
+    if (fileElement != null) {
+      const files = parse(fileElement.textContent);
+      fileElement.remove();
+      const blobs = new Map();
+      const urls = [];
+      for (const [name, binding] of Object.entries(bindings)) {
+        if (binding.type !== &quot;file&quot; || !hasOwn(files, binding.path)) continue;
+        const file = files[binding.path];
+        let blob = blobs.get(binding.path);
+        if (blob == null) {
+          const bytes = Uint8Array.fromBase64?.(file.base64) ??
+            Uint8Array.from(atob(file.base64), (char) =&gt; char.charCodeAt(0));
+          blob = new Blob([bytes], { type: file.mimeType });
+          blobs.set(binding.path, blob);
+        }
+        const url = URL.createObjectURL(blob);
+        urls.push(url);
+        values.set(name, { name: file.name, blob, url });
+        updates.push({ name, revision: 1, state: &quot;ready&quot;, value: { type: &quot;file&quot;, ...file } });
+      }
+      globalThis.addEventListener(&quot;pagehide&quot;, (event) =&gt; {
+        // A persisted pagehide can restore this same document and its subscriptions.
+        if (event.persisted) return;
+        for (const url of urls) URL.revokeObjectURL(url);
+        urls.length = 0;
+      });
+    }
+    if (mockElement != null || fileElement != null) connectorGlobals.visualizationData = { updates };
+    connectorGlobals.visualization = {
+      get bindings() {
+        return bindings;
+      },
+      /** @param {string} name @param {(value: unknown) =&gt; void} callback */
+      onData(name, callback) {
+        if (typeof callback !== &quot;function&quot;) {
+          throw new TypeError(&quot;onData requires a callback&quot;);
+        }
+        try {
+          callback(values.get(name));
+        } catch (error) {
+          // oxlint-disable-next-line no-console -- Keep authored callback failures local.
+          console.error(&quot;Live visualization data callback failed&quot;, error);
+        }
+        // A static preview delivers the current value once per subscription.
+        return () =&gt; {};
+      },
+    };
+  }
+  const syncTheme = () =&gt; {
+    const theme = mediaQuery.matches ? &quot;dark&quot; : &quot;light&quot;;
+    root.dataset.theme = theme;
+    globalThis.openai = {
+      ...globalThis.openai,
+      ...connectorGlobals,
+      openExternal,
+      sendFollowUpMessage,
+      setWidgetState,
+      theme,
+      visualizationStyleVariables: {},
+      visualizationTheme: theme,
+      widgetState: state,
+      statePersistence,
+      stateModelContext: &quot;none&quot;,
+    };
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: globalThis.openai },
+      }),
+    );
+  };
+  const sendHeight = () =&gt; {
+    postToHost(&quot;height&quot;, {
+      height: Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          document.body.getBoundingClientRect().height,
+        ),
+      ),
+    });
+  };
+
+  globalThis.addEventListener(
+    &quot;message&quot;,
+    (event) =&gt; {
+      const data = apply(getMessageData, event, []);
+      const ports = apply(getMessagePorts, event, []);
+      const source = apply(getMessageSource, event, []);
+      if (
+        hostPort != null ||
+        source !== parentWindow ||
+        typeof data !== &quot;object&quot; ||
+        data?.type !== &quot;codex-visualization-initialize&quot; ||
+        !isArray(ports) ||
+        ports.length !== 1
+      ) {
+        return;
+      }
+      apply(stopMessagePropagation, event, []);
+      const nextHostPort = ports[0];
+      try {
+        apply(addHostMessageListener, nextHostPort, [
+          &quot;message&quot;,
+          (event) =&gt; {
+            const data = apply(getMessageData, event, []);
+            if (typeof data === &quot;object&quot; &amp;&amp; data?.type === &quot;measure&quot;) {
+              sendHeight();
+            } else if (
+              typeof data === &quot;object&quot; &amp;&amp;
+              data?.type === &quot;widget-state-result&quot;
+            ) {
+              /** @type {unknown} */
+              const id = data.id;
+              if (typeof id !== &quot;number&quot;) {
+                return;
+              }
+              const pending = pendingStateWrites.get(id);
+              if (pending != null) {
+                pendingStateWrites.delete(id);
+                globalThis.clearTimeout(pending.timeout);
+                if (data.ok === true) {
+                  pending.resolve();
+                } else {
+                  pending.reject(persistenceError());
+                }
+              }
+            }
+          },
+        ]);
+        apply(startHostPort, nextHostPort, []);
+      } catch {
+        return;
+      }
+      hostPort = nextHostPort;
+      for (const [id, { serializedState }] of pendingStateWrites) {
+        postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+      }
+      sendHeight();
+    },
+    { capture: true },
+  );
+  document.currentScript?.remove();
+  mediaQuery.addEventListener(&quot;change&quot;, syncTheme);
+  globalThis.addEventListener(&quot;click&quot;, (event) =&gt; {
+    if (event.defaultPrevented) {
+      return;
+    }
+    let element = null;
+    if (event.target instanceof globalThis.Element) {
+      element = event.target;
+    } else if (event.target instanceof globalThis.Node) {
+      element = event.target.parentElement;
+    }
+    const link = element?.closest(&quot;a[href]&quot;);
+    const href = link?.getAttribute(&quot;href&quot;);
+    if (href == null) {
+      return;
+    }
+    if (href.startsWith(&quot;#&quot;)) {
+      let id;
+      try {
+        id = decodeURIComponent(href.slice(1));
+      } catch {
+        return;
+      }
+      const target = id.length === 0 ? root : document.getElementById(id);
+      if (
+        target == null ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      event.preventDefault();
+      postToHost(&quot;scroll-to&quot;, {
+        top: target.getBoundingClientRect().top + globalThis.scrollY,
+      });
+      return;
+    }
+    event.preventDefault();
+    openExternal({ href });
+  });
+  new ResizeObserver(sendHeight).observe(document.body);
+  syncTheme();
+})();
+&lt;/script&gt;
+&lt;div id=&quot;em-atlas&quot;&gt;
+  &lt;header class=&quot;em-header&quot;&gt;&lt;div&gt;&lt;div class=&quot;em-eyebrow&quot;&gt;FIELD ATLAS / EMERGENCY MEDICINE&lt;/div&gt;&lt;h1&gt;The work of a shift.&lt;/h1&gt;&lt;p&gt;US emergency physician · tasks, AI opportunities &amp; human judgment&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;em-edition&quot;&gt;RESEARCH EDITION&lt;br&gt;09 DEC 2026&lt;/div&gt;&lt;/header&gt;
+  &lt;div class=&quot;em-toolbar&quot;&gt;&lt;nav class=&quot;em-crumbs&quot; aria-label=&quot;Task map location&quot;&gt;&lt;/nav&gt;&lt;button class=&quot;em-home&quot; type=&quot;button&quot;&gt;Full map ↗&lt;/button&gt;&lt;/div&gt;
+  &lt;div class=&quot;em-layout&quot;&gt;
+    &lt;section class=&quot;em-map-area&quot; aria-label=&quot;Interactive radial task hierarchy&quot;&gt;
+      &lt;div class=&quot;em-map-top&quot;&gt;&lt;span&gt;PHYSICIAN AT THE CENTER&lt;/span&gt;&lt;span class=&quot;em-count&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&quot;em-heatbar&quot;&gt;&lt;label&gt;&lt;input type=&quot;checkbox&quot; class=&quot;em-heat-switch&quot; checked&gt; AI augmentation heat map&lt;/label&gt;&lt;label&gt;&lt;input type=&quot;checkbox&quot; class=&quot;em-high-only&quot; checked&gt; Highest AI potential only&lt;/label&gt;&lt;div class=&quot;em-scale&quot;&gt;Potential assistance &lt;span&gt;Limited&lt;/span&gt;&lt;span&gt;Moderate&lt;/span&gt;&lt;span&gt;Substantial&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;em-zoom-controls&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;em-minus&quot; aria-label=&quot;Zoom out&quot;&gt;−&lt;/button&gt;&lt;output class=&quot;em-zoom-level&quot; aria-live=&quot;polite&quot;&gt;100%&lt;/output&gt;&lt;button type=&quot;button&quot; class=&quot;em-plus&quot; aria-label=&quot;Zoom in&quot;&gt;+&lt;/button&gt;&lt;/div&gt;
+      &lt;div class=&quot;em-chart&quot;&gt;&lt;svg class=&quot;em-wheel&quot; role=&quot;img&quot; aria-label=&quot;Radial hierarchy. Explore the same branches using the buttons below.&quot;&gt;&lt;/svg&gt;&lt;button class=&quot;em-core&quot; type=&quot;button&quot; aria-label=&quot;Return one level&quot;&gt;&lt;span class=&quot;em-core-mark&quot;&gt;EM&lt;/span&gt;&lt;span class=&quot;em-core-label&quot;&gt;ON SHIFT&lt;/span&gt;&lt;/button&gt;&lt;/div&gt;
+      &lt;div class=&quot;em-caption&quot;&gt;INNER: DOMAINS &lt;span&gt;→&lt;/span&gt; WORKFLOWS &lt;span&gt;→&lt;/span&gt; INDIVIDUAL TASKS&lt;/div&gt;
+      &lt;p class=&quot;em-hint&quot;&gt;Scroll over a branch to zoom · drag to pan · scroll back to zoom out&lt;/p&gt;
+      &lt;div class=&quot;em-branch-heading&quot;&gt;EXPLORE DOMAINS&lt;/div&gt;&lt;div class=&quot;em-branches&quot;&gt;&lt;/div&gt;
+    &lt;/section&gt;
+    &lt;aside class=&quot;em-detail&quot; aria-label=&quot;Selected task details&quot;&gt;&lt;div class=&quot;em-detail-mode&quot;&gt;TASK INTELLIGENCE&lt;/div&gt;&lt;div class=&quot;em-detail-content&quot;&gt;&lt;/div&gt;&lt;/aside&gt;
+  &lt;/div&gt;
+  &lt;footer class=&quot;em-footer&quot;&gt;&lt;span&gt;Structure shows relationships, not workload or time.&lt;/span&gt;&lt;button class=&quot;em-method-toggle&quot; type=&quot;button&quot; aria-expanded=&quot;false&quot;&gt;Research &amp; sources +&lt;/button&gt;&lt;/footer&gt;
+  &lt;section class=&quot;em-method&quot; hidden&gt;&lt;h2&gt;Research &amp; interpretation&lt;/h2&gt;&lt;p&gt;Heat shades estimate how much of each task AI could assist under clinician oversight. Limited covers hands-on care and direct human interaction. Moderate covers clinical interpretation and coordination. Substantial covers retrieval, comparison and drafting. These editorial judgments describe potential assistance. They do not measure automation safety, clinical efficacy or time saved.&lt;/p&gt;&lt;p&gt;This is an original, broad task decomposition for a US emergency physician, informed by specialty frameworks and focused workflow sources. It is a task atlas, not a treatment protocol, validated job analysis, or exhaustive inventory of every diagnosis. Tasks often recur or run simultaneously. Team members share delivery; a physician does not personally perform every supporting action.&lt;/p&gt;&lt;p&gt;The 12 domains and granular actions are an editorial synthesis. AI opportunities and human checkpoints are proposed design annotations, not source-endorsed indications or evidence of product efficacy. Clinical use requires fit-for-purpose validation, local governance and clinician review. No readiness scores or estimated time savings are implied.&lt;/p&gt;&lt;p&gt;ABEM lists a 2025 model update, but its full journal article was inaccessible in this review. The accessible 2022 model and ACGME competencies provide the structural backbone. Public 2025/2026 updates supplement selected branches. Some ACEP policies required sign-in; their recommendations were not inferred. Sources reviewed on December 9, 2026.&lt;/p&gt;&lt;div class=&quot;em-source-list&quot;&gt;&lt;/div&gt;&lt;/section&gt;
+&lt;/div&gt;
+&lt;style&gt;
+#em-atlas{--em-bg:#050d18;--em-panel:#091625;--em-line:#1b3449;--em-text:#e3eff8;--em-muted:#9bb1c5;--em-cyan:#60e6f1;color:var(--em-text);background:var(--em-bg);font:14px/1.5 ui-sans-serif,-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,sans-serif;border-radius:16px;overflow:hidden;color-scheme:dark}
+#em-atlas *{box-sizing:border-box}#em-atlas h1,#em-atlas h2,#em-atlas h3,#em-atlas p{margin:0}#em-atlas button{font:inherit;color:inherit;cursor:pointer}#em-atlas button:focus-visible,#em-atlas a:focus-visible{outline:2px solid var(--em-cyan);outline-offset:3px}#em-atlas [hidden]{display:none!important}
+#em-atlas .em-header{display:flex;justify-content:space-between;gap:16px;padding:28px 30px 22px;padding-right:100px;border-bottom:1px solid var(--em-line);background:radial-gradient(ellipse at 10% 0%,#12324c88,transparent 70%)}#em-atlas .em-eyebrow{font-size:11px;letter-spacing:2px;color:var(--em-cyan);margin-bottom:9px}#em-atlas h1{font-size:32px;line-height:1.2;font-weight:500;letter-spacing:-1px}#em-atlas .em-header p{color:var(--em-muted);margin-top:9px;font-size:13px}#em-atlas .em-edition{font:11px/1.7 ui-monospace,monospace;letter-spacing:1px;color:var(--em-muted);white-space:nowrap;text-align:right;padding-top:3px}
+#em-atlas .em-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 24px;border-bottom:1px solid var(--em-line)}#em-atlas .em-crumbs{display:flex;gap:5px;align-items:center;flex-wrap:wrap;min-width:0;font-size:12px}#em-atlas .em-crumbs button{border:0;background:none;padding:5px;color:var(--em-muted);text-align:left}#em-atlas .em-crumbs button:last-child{color:var(--em-text)}#em-atlas .em-home{background:#12283a;border:1px solid #2c4b60;border-radius:5px;padding:6px 10px;white-space:nowrap;font-size:12px}
+#em-atlas .em-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px}#em-atlas .em-map-area{min-width:0;padding:18px 20px 22px;background:radial-gradient(ellipse at 50% 40%,#102b3e55,transparent 66%)}#em-atlas .em-map-top{display:flex;justify-content:space-between;gap:8px;font:10px/1.5 ui-monospace,monospace;letter-spacing:1px;color:var(--em-muted)}#em-atlas .em-chart{position:relative;max-width:690px;margin:0 auto}#em-atlas .em-wheel{display:block;width:100%;overflow:visible}#em-atlas .em-wheel .em-arc{cursor:pointer;transition:fill-opacity .15s,stroke-opacity .15s}#em-atlas .em-wheel .em-arc:hover{fill-opacity:.7;stroke-opacity:1}#em-atlas .em-wheel text{fill:var(--em-text);font-size:11px;font-weight:500;pointer-events:none}#em-atlas .em-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:22%;aspect-ratio:1;border-radius:50%;border:1px solid #65e7f4aa;background:radial-gradient(circle,#173f58 0%,#0a1b2a 65%);box-shadow:0 0 25px #45dfff25,inset 0 0 18px #4bd6eb25;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}#em-atlas .em-core:before{content:&quot;&quot;;position:absolute;inset:8%;border-radius:50%;border:1px dashed #5bdde77a;pointer-events:none}#em-atlas .em-core-mark{font-size:26px;font-weight:500;letter-spacing:3px;text-shadow:0 0 14px #4bd9eccc;color:#a4f5ff}#em-atlas .em-core-label{font:9px/1.5 ui-monospace,monospace;letter-spacing:1px;color:var(--em-muted)}#em-atlas .em-caption{text-align:center;font:10px/1.5 ui-monospace,monospace;letter-spacing:.7px;color:var(--em-muted)}#em-atlas .em-caption span{color:var(--em-cyan);padding:0 7px}#em-atlas .em-hint{text-align:center;color:var(--em-muted);font-size:12px;margin:7px 0 24px}#em-atlas .em-branch-heading{font:11px/1.5 ui-monospace,monospace;color:var(--em-muted);letter-spacing:1.3px;margin-bottom:10px}#em-atlas .em-branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}#em-atlas .em-branches button{background:#0b1b2b;border:1px solid var(--em-line);border-radius:5px;text-align:left;display:flex;gap:8px;align-items:center;padding:10px 9px;font-size:12px;min-height:43px;overflow-wrap:anywhere}#em-atlas .em-branches button:hover{background:#163249;border-color:#55798c}#em-atlas .em-dot{width:6px;height:6px;flex:0 0 6px;border-radius:50%;background:var(--branch-color);box-shadow:0 0 6px var(--branch-color)}#em-atlas .em-branches small{margin-left:auto;color:var(--em-muted);font-size:10px}
+#em-atlas .em-detail{border-left:1px solid var(--em-line);background:var(--em-panel);padding:22px;min-width:0}#em-atlas .em-detail-mode{font:10px/1.5 ui-monospace,monospace;letter-spacing:1.8px;color:var(--em-cyan);margin-bottom:22px}#em-atlas .em-node-path{color:var(--em-muted);font-size:11px;margin-bottom:9px;overflow-wrap:anywhere}#em-atlas .em-detail h2{font-size:22px;line-height:1.25;font-weight:500;letter-spacing:-.4px;margin-bottom:14px}#em-atlas .em-detail p{font-size:13px;line-height:1.65;color:#b9cbd9}#em-atlas .em-detail h3{font:11px/1.5 ui-monospace,monospace;letter-spacing:.7px;font-weight:500;margin-bottom:7px;color:var(--em-cyan)}#em-atlas .em-detail-block{margin-top:22px;padding-top:17px;border-top:1px solid var(--em-line)}#em-atlas .em-detail-block.human h3{color:#f3c083}#em-atlas .em-source-links{display:grid;gap:8px;margin-top:12px}#em-atlas a{color:#8ddfe8;text-decoration:none}#em-atlas a:hover{text-decoration:underline}#em-atlas .em-source-links a{font-size:11px;line-height:1.5}#em-atlas .em-detail .em-tag{display:inline-block;font-size:10px;letter-spacing:.5px;color:var(--em-muted);margin-top:15px;border:1px solid var(--em-line);padding:4px 7px;border-radius:4px}#em-atlas .em-open{background:#143248;border:1px solid #407287;border-radius:5px;padding:8px 11px;margin-top:17px;font-size:12px}
+#em-atlas .em-footer{border-top:1px solid var(--em-line);display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;color:var(--em-muted);font-size:11px}#em-atlas .em-method-toggle{border:0;background:none;color:var(--em-cyan);font-size:12px;white-space:nowrap;padding:5px}#em-atlas .em-method{border-top:1px solid var(--em-line);padding:25px 30px}#em-atlas .em-method h2{font-weight:500;font-size:20px;margin-bottom:12px}#em-atlas .em-method p{color:var(--em-muted);font-size:13px;max-width:850px;margin:10px 0}#em-atlas .em-source-list{display:grid;grid-template-columns:1fr 1fr;gap:18px 26px;margin-top:25px}#em-atlas .em-source-list a{font-size:13px}#em-atlas .em-source-list p{font-size:12px;margin:4px 0}
+@media(max-width:820px){#em-atlas .em-layout{grid-template-columns:1fr}#em-atlas .em-detail{border-left:0;border-top:1px solid var(--em-line)}#em-atlas .em-detail-content{display:grid;grid-template-columns:1fr 1fr;column-gap:25px}#em-atlas .em-detail-content&gt;.em-summary{grid-column:1/-1}#em-atlas .em-detail-mode{margin-bottom:12px}#em-atlas .em-edition{display:none}#em-atlas .em-map-area{padding-left:24px;padding-right:24px}#em-atlas .em-detail-block{margin-top:16px}}
+@media(max-width:450px){#em-atlas .em-header{padding:23px 18px;padding-right:55px}#em-atlas h1{font-size:27px}#em-atlas .em-toolbar{padding:10px 14px}#em-atlas .em-map-area{padding:16px 10px}#em-atlas .em-branches{grid-template-columns:1fr 1fr}#em-atlas .em-detail-content{display:block}#em-atlas .em-detail{padding:20px}#em-atlas .em-core-mark{font-size:19px}#em-atlas .em-core-label{font-size:8px;letter-spacing:0}#em-atlas .em-caption{font-size:9px;letter-spacing:0}#em-atlas .em-caption span{padding:0 2px}#em-atlas .em-map-top{font-size:9px;letter-spacing:0}#em-atlas .em-footer{padding:14px;align-items:flex-start;flex-direction:column;gap:4px}#em-atlas .em-source-list{grid-template-columns:1fr}#em-atlas .em-method{padding:20px}}
+@media(prefers-reduced-motion:reduce){#em-atlas *{transition:none!important}}
+#em-atlas .em-heatbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:15px;font-size:12px}#em-atlas .em-heat-switch{accent-color:#80ece1}#em-atlas .em-scale{display:flex;flex-wrap:wrap;gap:7px;color:#c9dee2}#em-atlas .em-scale span:before{content:&quot;&quot;;display:inline-block;width:10px;height:10px;vertical-align:middle;margin-right:4px;background:#263847;border:1px solid #829ba5}#em-atlas .em-scale span:nth-child(2):before{background:#478891}#em-atlas .em-scale span:nth-child(3):before{background:#a2fff0}#em-atlas .em-wheel.heat-active .em-arc:hover{fill-opacity:1;stroke:#fff}
+&lt;/style&gt;
+&lt;style&gt;
+#em-atlas .em-chart{overflow:hidden;touch-action:none;cursor:grab;overscroll-behavior:contain}
+#em-atlas .em-chart.is-dragging,#em-atlas .em-chart.is-dragging .em-arc{cursor:grabbing}
+#em-atlas .em-wheel{overflow:hidden}#em-atlas .em-wheel .em-arc{cursor:inherit}
+#em-atlas .em-zoom-controls{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin-top:10px}
+#em-atlas .em-zoom-controls button{background:#12283a;border:1px solid #2c4b60;border-radius:5px;width:36px;height:32px;font-size:19px}
+#em-atlas .em-zoom-level{font:12px ui-monospace,monospace;min-width:45px;text-align:center;color:var(--em-cyan)}
+@media(pointer:coarse){#em-atlas .em-zoom-controls button{width:44px;height:44px}}
+&lt;/style&gt;
+&lt;script&gt;
+(()=&gt;{
+const sources = {
+ model:[&#x27;ABEM · EM Model (2022 full text)&#x27;,&#x27;https://www.abem.org/wp-content/uploads/2024/07/2022-EM-Model-for-Website.pdf&#x27;,&#x27;Framework for scope; this map reorganizes tasks rather than reproducing the model.&#x27;],
+ update:[&#x27;ABEM · Model version information&#x27;,&#x27;https://www.abem.org/resources/em-model/&#x27;,&#x27;2025 update announced; 2022 remains the examination basis. Full 2025 article was inaccessible in this review.&#x27;],
+ milestones:[&#x27;ACGME · Emergency Medicine Milestones&#x27;,&#x27;https://www.acgme.org/globalassets/pdfs/milestones/emergencymedicinemilestones.pdf&#x27;,&#x27;Competencies including stabilization, diagnostic reasoning, reassessment, multitasking and systems practice.&#x27;],
+ policy:[&#x27;ACEP · Clinical policy index&#x27;,&#x27;https://www.acep.org/clinicalpolicies/&#x27;,&#x27;Clinical topic coverage; several individual policies required sign-in and were not used for detailed recommendations.&#x27;],
+ triage:[&#x27;AHRQ PSNet · Timeliness of ED care&#x27;,&#x27;https://psnet.ahrq.gov/web-mm/some-patients-cant-wait-improving-timeliness-emergency-department-care&#x27;,&#x27;Triage, deterioration and waiting-room reassessment.&#x27;],
+ emtala:[&#x27;CMS · Emergency room protections&#x27;,&#x27;https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights&#x27;,&#x27;Screening, stabilization and appropriate transfer.&#x27;],
+ airway:[&#x27;ACEP · Endotracheal intubation&#x27;,&#x27;https://www.acep.org/patient-care/clinical-policies/endotracheal-intubation&#x27;,&#x27;January 2026 policy; airway risk and peri-intubation physiology.&#x27;],
+ als:[&#x27;AHA · Adult advanced life support&#x27;,&#x27;https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support&#x27;,&#x27;2025 resuscitation framework.&#x27;],
+ sepsis:[&#x27;SCCM · Surviving Sepsis Campaign 2021&#x27;,&#x27;https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-guidelines-2021?device=c&#x27;,&#x27;Recognition, resuscitation, infection treatment and reassessment; not used as a dosing protocol.&#x27;],
+ trauma:[&#x27;ACS · ATLS 11 update&#x27;,&#x27;https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/acs-brief/september-16-2025-issue/trauma-care-gets-major-upgrade-with-launch-of-atls-11/&#x27;,&#x27;2025 update: xABCDE, surveys, team communication and transfer.&#x27;],
+ ultrasound:[&#x27;ACEP · Ultrasound scope and guidelines&#x27;,&#x27;https://www.acep.org/siteassets/sites/acep/media/ultrasound/pointofcareultrasound-guidelines.pdf&#x27;,&#x27;Point-of-care imaging, guidance, documentation and quality assurance.&#x27;],
+ sedation:[&#x27;AAEM · Procedural sedation consensus&#x27;,&#x27;https://www.aaem.org/statements/procedural-sedation-consensus-statement/&#x27;,&#x27;Sedation as a monitored clinical procedure; older consensus, not a current medication protocol.&#x27;],
+ pediatric:[&#x27;ACEP/AAP/ACS/ENA · Pediatric readiness report&#x27;,&#x27;https://www.acep.org/siteassets/new-pdfs/preps/pediatric-readiness-in-the-emergency-department---technical-report.pdf&#x27;,&#x27;Child-specific equipment, medication safety, staff skills and transfer planning.&#x27;],
+ geriatric:[&#x27;ACEP · Geriatric care resources&#x27;,&#x27;https://www.acep.org/by-medical-focus/geriatrics/geriatric-care-in-the-ed/&#x27;,&#x27;Older-adult care, delirium and geriatric ED guidelines.&#x27;],
+ suicide:[&#x27;NIMH · Adult ED suicide safety assessment&#x27;,&#x27;https://www.nimh.nih.gov/research/research-conducted-at-nimh/asq-toolkit-materials/adult-ed/adult-emergency-department-brief-suicide-safety-assessment-guide&#x27;,&#x27;Assessment, immediate safety, disposition and safety planning.&#x27;],
+ palliative:[&#x27;AAEM · Palliative care in the ED&#x27;,&#x27;https://www.aaem.org/statements/palliative-care-in-ed/&#x27;,&#x27;Goals, symptom relief and support for serious illness.&#x27;],
+ handoff:[&#x27;AHRQ TeamSTEPPS · Handoff&#x27;,&#x27;https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html&#x27;,&#x27;Structured transfer of information and responsibility with direct communication.&#x27;],
+ discharge:[&#x27;PA Patient Safety Authority · Disposition to departure&#x27;,&#x27;https://patientsafety.pa.gov/ADVISORIES/Pages/201512_132.aspx&#x27;,&#x27;Discharge communication and transition failures; older safety review.&#x27;],
+ boarding:[&#x27;ACEP · Boarding and crowding resources&#x27;,&#x27;https://www.acep.org/administration/crowding--boarding/&#x27;,&#x27;Hospital-wide flow constraints and boarding.&#x27;],
+ infection:[&#x27;CDC · Preventing respiratory pathogen transmission&#x27;,&#x27;https://www.cdc.gov/infection-control/hcp/viral-respiratory-prevention/&#x27;,&#x27;Early recognition, separation and infection prevention.&#x27;],
+ notes:[&#x27;SAEM · Documentation of ED encounters&#x27;,&#x27;https://www.saem.org/about-saem/academies-interest-groups-affiliates2/cdem/for-students/online-education/m3-curriculum/documentation/documentation-of-em-encounters&#x27;,&#x27;History, examination, reasoning and encounter documentation.&#x27;],
+ coding:[&#x27;ACEP · ED evaluation and management FAQs&#x27;,&#x27;https://www.acep.org/administration/reimbursement/reimbursement-faqs/2023-ed-em-guidelines-faqs&#x27;,&#x27;Document the care and decision-making actually performed.&#x27;],
+ ai:[&#x27;EM organizations · 2026 AI consensus announcement&#x27;,&#x27;https://www.acep.org/news/acep-newsroom-articles/3-18-26-leading-em-organizations-issue-consensus-statement-on-artificial-intelligence-in-em&#x27;,&#x27;Physician authority, governance, patient safety and privacy.&#x27;],
+ stack:[&#x27;ACEP Informatics · The EM physician’s AI stack&#x27;,&#x27;https://www.acep.org/informatics/newsroom/may-2026/the-em-physicians-ai-stack&#x27;,&#x27;Section commentary on different risks of documentation, operational and clinical AI uses; not an efficacy trial.&#x27;]
+};
+// Original workflow decomposition. Sources support the branch, not a validated completeness claim.
+const domains = [
+[&#x27;Arrival&#x27;,&#x27;Arrival &amp; initial prioritization&#x27;,&#x27;Receive the patient, recognize urgency and establish a safe starting point.&#x27;,[&#x27;triage&#x27;,&#x27;emtala&#x27;,&#x27;handoff&#x27;,&#x27;infection&#x27;],[
+[&#x27;Prearrival &amp; EMS&#x27;,&#x27;Organize the first minutes before and during arrival.&#x27;,&#x27;Extract EMS chronology and flag missing handoff fields.&#x27;,&#x27;Confirm the story directly; decide activations and immediate priorities.&#x27;,&#x27;Prepare room and team|Receive mechanism or symptom timeline|Reconcile prehospital treatment|Clarify response during transport|Identify unresolved EMS concerns&#x27;],
+[&#x27;First look&#x27;,&#x27;Recognize patients who cannot safely wait.&#x27;,&#x27;Highlight abnormal trends from available observations.&#x27;,&#x27;Examine the patient; do not let a reassuring score override concern.&#x27;,&#x27;Assess appearance and work of breathing|Recognize altered consciousness|Identify bleeding or poor perfusion|Escalate to resuscitation space|Request immediate bedside support&#x27;],
+[&#x27;Triage partnership&#x27;,&#x27;Work with triage nursing to match urgency to resources.&#x27;,&#x27;Surface overdue reassessments and conflicting observations.&#x27;,&#x27;Nurses ordinarily perform triage; physicians address escalation and clinical uncertainty.&#x27;,&#x27;Review triage concerns|Identify time-sensitive presentations|Arrange monitoring appropriate to risk|Reassess waiting-room deterioration|Reprioritize after new information&#x27;],
+[&#x27;Screening &amp; access&#x27;,&#x27;Start an appropriate medical screening examination.&#x27;,&#x27;Reconcile identity and flag incomplete screening documentation.&#x27;,&#x27;Qualified clinicians perform screening and determine emergency conditions.&#x27;,&#x27;Confirm patient identity|Identify presenting concern|Begin medical screening|Avoid payment-related care delay|Clarify limits of local capability&#x27;],
+[&#x27;Immediate precautions&#x27;,&#x27;Reduce preventable exposure and safety risks.&#x27;,&#x27;Prompt relevant precautions from documented symptoms.&#x27;,&#x27;Choose precautions and safety measures from real clinical context.&#x27;,&#x27;Identify isolation needs|Coordinate protective equipment|Assess immediate violence risk|Arrange observation when needed|Accommodate language and mobility needs&#x27;]
+]],
+[&#x27;Resuscitate&#x27;,&#x27;Resuscitation &amp; stabilization&#x27;,&#x27;Lead parallel assessment and treatment of immediate threats.&#x27;,[&#x27;als&#x27;,&#x27;airway&#x27;,&#x27;trauma&#x27;,&#x27;sepsis&#x27;],[
+[&#x27;Airway &amp; ventilation&#x27;,&#x27;Plan airway support and rescue options.&#x27;,&#x27;Surface airway history and help track preparation steps.&#x27;,&#x27;The clinician selects the plan, performs the procedure and manages failure.&#x27;,&#x27;Assess oxygenation and ventilation|Prepare suction and oxygen delivery|Plan difficult-airway backup|Optimize peri-intubation physiology|Confirm airway placement|Reassess ventilation and sedation&#x27;],
+[&#x27;Circulatory collapse&#x27;,&#x27;Identify the shock pattern while supporting perfusion.&#x27;,&#x27;Display hemodynamic trends and treatment chronology.&#x27;,&#x27;Interpret physiology at the bedside and individualize resuscitation.&#x27;,&#x27;Assess perfusion|Consider hemorrhagic and nonhemorrhagic causes|Obtain vascular access|Select fluid or blood strategy|Consider vasoactive support|Reassess response and overload&#x27;],
+[&#x27;Cardiac arrest&#x27;,&#x27;Coordinate the resuscitation team.&#x27;,&#x27;Assist timekeeping and produce a reviewable event record.&#x27;,&#x27;Humans interpret rhythm, deliver interventions and decide continuation.&#x27;,&#x27;Assign team roles|Coordinate CPR quality|Interpret rhythm|Direct indicated defibrillation|Evaluate reversible causes|Plan post-arrest care&#x27;],
+[&#x27;Major trauma&#x27;,&#x27;Prioritize injuries that threaten life or limb.&#x27;,&#x27;Assemble mechanism, treatments and timestamps into a timeline.&#x27;,&#x27;Direct hemorrhage control, examination and definitive-care decisions.&#x27;,&#x27;Control catastrophic external bleeding|Perform primary survey|Coordinate blood and surgical response|Perform secondary survey when feasible|Prevent hypothermia|Arrange definitive care or transfer&#x27;],
+[&#x27;Sepsis &amp; critical infection&#x27;,&#x27;Assess infection likelihood and organ dysfunction.&#x27;,&#x27;Flag possible deterioration and retrieve prior microbiology.&#x27;,&#x27;Avoid treating model alerts as diagnoses; select and reassess therapy.&#x27;,&#x27;Assess possible infection source|Identify organ dysfunction|Obtain indicated cultures and tests|Select antimicrobial treatment|Evaluate source-control needs|Reassess perfusion and treatment response&#x27;]
+]],
+[&#x27;Assess&#x27;,&#x27;History, examination &amp; context&#x27;,&#x27;Build a reliable clinical picture from people, records and examination.&#x27;,[&#x27;model&#x27;,&#x27;milestones&#x27;],[
+[&#x27;Presenting story&#x27;,&#x27;Establish what happened and why the patient sought care.&#x27;,&#x27;Draft a symptom timeline from the conversation.&#x27;,&#x27;Verify omissions, contradictions and whose account is being recorded.&#x27;,&#x27;Establish symptom onset|Characterize progression|Elicit associated symptoms|Identify pertinent negatives|Clarify patient priorities&#x27;],
+[&#x27;Record synthesis&#x27;,&#x27;Recover history that changes today’s decisions.&#x27;,&#x27;Summarize prior encounters with dates and source links.&#x27;,&#x27;Check original records for high-stakes details and stale information.&#x27;,&#x27;Review prior diagnoses|Compare previous test results|Identify recent procedures|Review previous treatment responses|Contact collateral historians&#x27;],
+[&#x27;Medication context&#x27;,&#x27;Understand exposures, treatment and potential harm.&#x27;,&#x27;Reconcile conflicting lists and flag possible interactions.&#x27;,&#x27;Confirm actual use, allergy reaction and clinical relevance.&#x27;,&#x27;Verify current medications|Clarify allergy reactions|Check anticoagulant use|Identify recent medication changes|Ask about supplements and substances&#x27;],
+[&#x27;Focused examination&#x27;,&#x27;Perform an examination matched to the presentation.&#x27;,&#x27;Organize findings that the clinician explicitly reports.&#x27;,&#x27;AI cannot infer an examination that was not performed.&#x27;,&#x27;Assess mental status|Examine relevant organ systems|Evaluate focal neurological findings|Assess neurovascular status when relevant|Repeat a changing examination&#x27;],
+[&#x27;Patient circumstances&#x27;,&#x27;Identify factors that change the feasible care plan.&#x27;,&#x27;Organize stated access barriers and accommodation needs.&#x27;,&#x27;Ask respectfully; do not infer preferences from demographics.&#x27;,&#x27;Clarify baseline function|Arrange a qualified interpreter|Identify caregiver support|Ask about treatment access|Identify disability accommodations&#x27;]
+]],
+[&#x27;Diagnose&#x27;,&#x27;Diagnostic reasoning &amp; testing&#x27;,&#x27;Move from an undifferentiated presentation to a defensible working assessment.&#x27;,[&#x27;milestones&#x27;,&#x27;policy&#x27;,&#x27;ultrasound&#x27;],[
+[&#x27;Differential diagnosis&#x27;,&#x27;Keep common and dangerous alternatives in view.&#x27;,&#x27;Offer a differential checklist tied to documented findings.&#x27;,&#x27;Determine plausibility and resist anchoring on generated suggestions.&#x27;,&#x27;State a working problem representation|List time-sensitive alternatives|Rank plausible causes|Look for discordant findings|Revise after new evidence&#x27;],
+[&#x27;Testing strategy&#x27;,&#x27;Choose investigations that can change management.&#x27;,&#x27;Retrieve relevant decision tools and show required inputs.&#x27;,&#x27;Verify eligibility, inputs and limitations before using any rule.&#x27;,&#x27;Estimate pretest probability|Check decision-rule applicability|Compare test benefits and harms|Choose targeted laboratory studies|Choose imaging strategy|Consider observation instead of testing&#x27;],
+[&#x27;ECG &amp; monitoring&#x27;,&#x27;Integrate electrical findings with the patient’s condition.&#x27;,&#x27;Assist comparison with prior tracings using validated systems.&#x27;,&#x27;Interpret the tracing and act on clinical instability independently.&#x27;,&#x27;Review ECG quality|Assess rate and rhythm|Evaluate ischemic changes|Compare prior ECGs|Review intervals and conduction|Repeat when symptoms evolve&#x27;],
+[&#x27;Imaging &amp; ultrasound&#x27;,&#x27;Use imaging to answer a specific clinical question.&#x27;,&#x27;Assist measurement, retrieval or worklist prioritization where validated.&#x27;,&#x27;Acquire adequate views and integrate limitations with the clinical assessment.&#x27;,&#x27;Define imaging question|Acquire indicated bedside views|Assess image adequacy|Interpret relevant findings|Reconcile preliminary and final reports|Document and archive ultrasound&#x27;],
+[&#x27;Result integration&#x27;,&#x27;Close the loop between a test and an action.&#x27;,&#x27;Track outstanding results and highlight discrepancies.&#x27;,&#x27;Validate results and decide whether they change treatment or disposition.&#x27;,&#x27;Review critical laboratory results|Check specimen or measurement error|Compare serial values|Reconcile conflicting evidence|Communicate actionable findings|Assign ownership of pending tests&#x27;]
+]],
+[&#x27;Treat&#x27;,&#x27;Condition-specific management&#x27;,&#x27;Apply diagnosis, severity, uncertainty and patient preferences to treatment.&#x27;,[&#x27;policy&#x27;,&#x27;model&#x27;,&#x27;sepsis&#x27;],[
+[&#x27;Cardiopulmonary&#x27;,&#x27;Coordinate acute cardiac and respiratory care.&#x27;,&#x27;Retrieve local pathways and organize contraindication checks.&#x27;,&#x27;Choose treatment and specialist activation; verify all rule inputs.&#x27;,&#x27;Manage suspected acute coronary syndrome|Evaluate pulmonary embolism|Treat obstructive airway exacerbation|Manage acute heart failure|Treat significant dysrhythmia&#x27;],
+[&#x27;Neurologic&#x27;,&#x27;Recognize time-dependent neurological emergencies.&#x27;,&#x27;Assemble onset history, baseline function and relevant medications.&#x27;,&#x27;Verify last-known-well and examination; determine eligibility with specialists.&#x27;,&#x27;Activate stroke evaluation|Assess seizure and recovery|Evaluate dangerous headache causes|Investigate altered mental status|Assess spinal cord emergencies&#x27;],
+[&#x27;Abdominal &amp; genitourinary&#x27;,&#x27;Identify surgical, vascular and urological threats.&#x27;,&#x27;Summarize evolving symptoms, tests and consultant recommendations.&#x27;,&#x27;Perform serial examination and decide urgency of intervention.&#x27;,&#x27;Evaluate acute abdominal pain|Identify gastrointestinal bleeding|Assess obstruction or perforation|Evaluate renal colic and infection|Recognize testicular or ovarian torsion&#x27;],
+[&#x27;Metabolic &amp; toxicologic&#x27;,&#x27;Treat physiological derangement and exposure.&#x27;,&#x27;Organize exposure timelines and serial laboratory values.&#x27;,&#x27;Verify calculations and treatment with current protocols and poison expertise.&#x27;,&#x27;Evaluate glucose emergencies|Manage electrolyte derangements|Assess acid-base abnormalities|Identify toxic exposures|Consult poison control when indicated|Treat withdrawal syndromes&#x27;],
+[&#x27;Other acute presentations&#x27;,&#x27;Manage the remaining breadth of unscheduled care.&#x27;,&#x27;Retrieve references and help organize follow-up needs.&#x27;,&#x27;Examine the patient and recognize threats that need specialist care.&#x27;,&#x27;Assess vision-threatening eye symptoms|Treat acute ear nose and dental problems|Evaluate skin and soft-tissue disease|Manage environmental injury|Assess hematologic and oncologic emergencies|Treat musculoskeletal injury&#x27;],
+[&#x27;Medication &amp; symptom care&#x27;,&#x27;Choose a practical treatment and assess its effects.&#x27;,&#x27;Assist interaction checks and draft patient instructions.&#x27;,&#x27;Verify drug, dose, route, patient factors and actual response before approval.&#x27;,&#x27;Choose analgesia|Treat nausea and dehydration|Check renal and pregnancy considerations|Consider antimicrobial stewardship|Reassess adverse effects|Plan feasible outpatient medications&#x27;]
+]],
+[&#x27;Procedures&#x27;,&#x27;Procedures &amp; bedside interventions&#x27;,&#x27;Prepare, perform and follow through on technical care.&#x27;,[&#x27;model&#x27;,&#x27;sedation&#x27;,&#x27;ultrasound&#x27;,&#x27;airway&#x27;],[
+[&#x27;Consent &amp; setup&#x27;,&#x27;Prepare patient, team and equipment for a procedure.&#x27;,&#x27;Assemble a procedure-specific preparation checklist.&#x27;,&#x27;Confirm indication, alternatives, consent and readiness in person.&#x27;,&#x27;Confirm indication and alternatives|Assess consent or emergency exception|Perform time-out|Prepare sterile equipment|Plan monitoring and rescue&#x27;],
+[&#x27;Access &amp; drainage&#x27;,&#x27;Perform invasive bedside procedures within privileges.&#x27;,&#x27;Support equipment checks and draft procedure records.&#x27;,&#x27;Perform the intervention and assess complications.&#x27;,&#x27;Obtain difficult peripheral access|Place intraosseous access|Place central or arterial access|Perform chest drainage when indicated|Perform lumbar puncture when indicated&#x27;],
+[&#x27;Wounds &amp; injuries&#x27;,&#x27;Restore function and reduce complications.&#x27;,&#x27;Assist documentation of injury and follow-up requirements.&#x27;,&#x27;Inspect anatomy, perform treatment and confirm function afterward.&#x27;,&#x27;Explore and irrigate wounds|Repair appropriate lacerations|Drain suitable abscesses|Reduce selected fractures or dislocations|Apply splints|Recheck distal neurovascular findings&#x27;],
+[&#x27;Sedation &amp; regional analgesia&#x27;,&#x27;Provide monitored comfort for painful procedures.&#x27;,&#x27;Track observations and draft a sedation timeline.&#x27;,&#x27;Select medication, monitor physiology and manage airway or other complications.&#x27;,&#x27;Assess sedation risks|Prepare rescue capability|Coordinate independent monitoring|Provide sedation or local anesthesia|Perform selected nerve blocks|Confirm recovery readiness&#x27;],
+[&#x27;Procedure follow-through&#x27;,&#x27;Close the clinical and documentation loop.&#x27;,&#x27;Draft notes from confirmed events and flag missing follow-up fields.&#x27;,&#x27;Verify success, complications and aftercare instructions.&#x27;,&#x27;Confirm procedure result|Check immediate complications|Document attempts and findings|Explain aftercare|Arrange removal or recheck&#x27;]
+]],
+[&#x27;Reassess&#x27;,&#x27;Reassessment &amp; ongoing care&#x27;,&#x27;Repeatedly revisit patients, hypotheses and treatment response.&#x27;,[&#x27;milestones&#x27;,&#x27;triage&#x27;,&#x27;boarding&#x27;,&#x27;sepsis&#x27;],[
+[&#x27;Serial bedside review&#x27;,&#x27;Detect change after the initial assessment.&#x27;,&#x27;Display trends and suggest review reminders.&#x27;,&#x27;Examine patients again; absence of an alert is not reassurance.&#x27;,&#x27;Repeat vital-sign review|Repeat relevant examination|Reassess pain and distress|Check treatment response|Update working diagnosis&#x27;],
+[&#x27;Deterioration response&#x27;,&#x27;Escalate promptly when the trajectory changes.&#x27;,&#x27;Identify possible changes in monitored physiology.&#x27;,&#x27;Verify signals and decide the response without waiting for AI.&#x27;,&#x27;Confirm abnormal observation|Return to immediate-threat assessment|Call additional support|Escalate monitoring or treatment|Revise disposition&#x27;],
+[&#x27;Observation care&#x27;,&#x27;Manage diagnostic and therapeutic uncertainty over time.&#x27;,&#x27;Track planned endpoints and incomplete reassessments.&#x27;,&#x27;Set clinically meaningful endpoints and interpret the whole course.&#x27;,&#x27;Define observation purpose|Plan serial testing when indicated|Assess oral intake or ambulation|Review readiness milestones|Decide discharge or admission&#x27;],
+[&#x27;Boarding care&#x27;,&#x27;Maintain care while a patient awaits a destination.&#x27;,&#x27;Track time-sensitive care needs and unresolved responsibilities.&#x27;,&#x27;Agree ownership with admitting teams and respond to new emergencies.&#x27;,&#x27;Clarify responsible service|Review essential medications|Address comfort and nutrition|Prevent avoidable immobility harms|Reassess psychiatric safety|Escalate changing care needs&#x27;],
+[&#x27;Multiple-patient management&#x27;,&#x27;Maintain awareness across an interrupted shift.&#x27;,&#x27;Organize outstanding actions with owners and timestamps.&#x27;,&#x27;Choose priorities from acuity, workload and bedside information.&#x27;,&#x27;Review active patient list|Prioritize unstable patients|Track pending actions|Resume interrupted tasks|Delegate with closed-loop confirmation&#x27;]
+]],
+[&#x27;Communicate&#x27;,&#x27;Communication, consent &amp; teamwork&#x27;,&#x27;Create shared understanding with patients, families and colleagues.&#x27;,[&#x27;handoff&#x27;,&#x27;palliative&#x27;,&#x27;milestones&#x27;],[
+[&#x27;Patient explanations&#x27;,&#x27;Explain the assessment in language the patient can use.&#x27;,&#x27;Draft plain-language explanations for clinician review.&#x27;,&#x27;Convey uncertainty and check understanding; use qualified interpreters as needed.&#x27;,&#x27;Explain the working diagnosis|Discuss remaining uncertainty|Describe next steps|Invite questions|Check understanding&#x27;],
+[&#x27;Shared decisions &amp; refusal&#x27;,&#x27;Understand values, capacity and informed choices.&#x27;,&#x27;Organize options and document the discussion.&#x27;,&#x27;Assess decision-making capacity and conduct the actual conversation.&#x27;,&#x27;Elicit patient goals|Discuss benefits and burdens|Assess capacity for the decision|Explore reasons for refusal|Offer feasible alternatives|Document an informed plan&#x27;],
+[&#x27;Consultation&#x27;,&#x27;Ask a clear question and agree on a plan.&#x27;,&#x27;Draft a concise consult summary from verified data.&#x27;,&#x27;Speak directly when urgency or ambiguity requires it and resolve disagreement.&#x27;,&#x27;Identify the consultation question|Communicate acuity and findings|Discuss recommendations|Clarify who acts next|Escalate unresolved disagreement&#x27;],
+[&#x27;Serious illness &amp; death&#x27;,&#x27;Support patients and families during high-stakes conversations.&#x27;,&#x27;Retrieve documented preferences and organize a conversation record.&#x27;,&#x27;Build trust, discuss prognosis and confirm goals personally.&#x27;,&#x27;Identify surrogate decision maker|Review advance-care preferences|Discuss resuscitation goals|Provide symptom-focused care|Deliver serious news|Support bereaved family&#x27;],
+[&#x27;Team leadership&#x27;,&#x27;Coordinate effective work across the care team.&#x27;,&#x27;Summarize agreed tasks and identify unacknowledged requests.&#x27;,&#x27;Lead the team and resolve concerns; AI does not assign clinical responsibility.&#x27;,&#x27;Run a focused huddle|Assign roles clearly|Confirm critical instructions|Invite safety concerns|Supervise trainees and delegated care|Debrief a difficult case&#x27;]
+]],
+[&#x27;Disposition&#x27;,&#x27;Disposition, transitions &amp; follow-up&#x27;,&#x27;Choose a safe destination and make responsibility explicit.&#x27;,[&#x27;discharge&#x27;,&#x27;handoff&#x27;,&#x27;emtala&#x27;],[
+[&#x27;Disposition decision&#x27;,&#x27;Match needs and trajectory to the next care setting.&#x27;,&#x27;Summarize unresolved issues and documented barriers.&#x27;,&#x27;Decide discharge, observation, admission or transfer with the patient and team.&#x27;,&#x27;Review stability and trajectory|Assess unresolved diagnostic risk|Consider functional and social needs|Select level of care|Explain the destination decision&#x27;],
+[&#x27;Discharge preparation&#x27;,&#x27;Turn the plan into actions a patient can carry out.&#x27;,&#x27;Draft personalized instructions from a verified plan.&#x27;,&#x27;Verify accuracy, feasibility, language and patient understanding.&#x27;,&#x27;Explain diagnosis and uncertainty|Review medication changes|Give specific return precautions|Set follow-up expectations|Use teach-back|Confirm transport and support&#x27;],
+[&#x27;Admission handoff&#x27;,&#x27;Transfer care with a clear account of current risk.&#x27;,&#x27;Draft a structured handoff with pending items.&#x27;,&#x27;Confirm acceptance and communicate contingencies directly.&#x27;,&#x27;Identify receiving clinician|Summarize illness severity|Review treatment and response|Assign pending-result ownership|Communicate contingency plans&#x27;],
+[&#x27;Interfacility transfer&#x27;,&#x27;Arrange a destination capable of providing needed care.&#x27;,&#x27;Compile records, images and a transfer checklist.&#x27;,&#x27;Determine benefits and risks, acceptance, stabilization and transport capability.&#x27;,&#x27;Identify needed capability|Confirm receiving acceptance|Continue stabilizing care|Select appropriate transport support|Send relevant records|Document transfer rationale&#x27;],
+[&#x27;After-departure results&#x27;,&#x27;Act on findings that return after the visit.&#x27;,&#x27;Track final reports and draft callback worklists.&#x27;,&#x27;Review significance, contact the patient and document a closed loop.&#x27;,&#x27;Review culture follow-up|Reconcile imaging overreads|Identify incidental findings needing action|Contact patient or next clinician|Document action and failed contact attempts&#x27;]
+]],
+[&#x27;Adapt care&#x27;,&#x27;Special populations &amp; safeguarding&#x27;,&#x27;Adapt every other domain to age, circumstances and vulnerability.&#x27;,[&#x27;pediatric&#x27;,&#x27;geriatric&#x27;,&#x27;suicide&#x27;,&#x27;policy&#x27;],[
+[&#x27;Children &amp; adolescents&#x27;,&#x27;Adapt care to development, size and family context.&#x27;,&#x27;Flag missing weight units and surface age-specific equipment needs.&#x27;,&#x27;Verify weight, calculations, examination and transfer needs.&#x27;,&#x27;Use kilogram weight|Select child-sized equipment|Assess age-specific vital signs|Include caregiver history|Recognize safeguarding concerns|Plan pediatric-capable follow-up&#x27;],
+[&#x27;Older adults&#x27;,&#x27;Recognize vulnerability and atypical illness.&#x27;,&#x27;Assemble baseline function and medication history.&#x27;,&#x27;Distinguish acute change from baseline and assess safe support needs.&#x27;,&#x27;Assess delirium|Clarify baseline cognition|Review falls and mobility|Identify medication-related harm|Assess frailty and support&#x27;],
+[&#x27;Pregnancy &amp; postpartum&#x27;,&#x27;Consider maternal and pregnancy-related emergencies.&#x27;,&#x27;Organize gestational history and prior obstetric records.&#x27;,&#x27;Evaluate the patient and coordinate timely obstetric expertise.&#x27;,&#x27;Establish pregnancy context|Evaluate pain or bleeding|Assess hypertensive complications|Recognize postpartum emergencies|Prepare for unexpected delivery|Arrange obstetric or neonatal support&#x27;],
+[&#x27;Behavioral crisis&#x27;,&#x27;Provide medical assessment and immediate safety.&#x27;,&#x27;Structure documented risk factors and missing assessment items.&#x27;,&#x27;Directly assess suicide risk, capacity and disposition; no automated clearance.&#x27;,&#x27;Assess immediate self-harm risk|Evaluate medical contributors|Use verbal de-escalation|Coordinate safe observation|Plan least-restrictive treatment|Create a collaborative safety plan&#x27;],
+[&#x27;Safeguarding &amp; access&#x27;,&#x27;Address risks that extend beyond the presenting symptom.&#x27;,&#x27;Retrieve local referral options and organize documented concerns.&#x27;,&#x27;Discuss sensitive issues privately and apply local reporting requirements.&#x27;,&#x27;Assess possible abuse or neglect|Offer sexual-assault resources|Identify trafficking concerns|Address housing or food insecurity|Coordinate social work|Protect privacy for patients in custody&#x27;]
+]],
+[&#x27;Document&#x27;,&#x27;Documentation &amp; accountable practice&#x27;,&#x27;Create an accurate record of care, reasoning and responsibility.&#x27;,[&#x27;notes&#x27;,&#x27;coding&#x27;,&#x27;emtala&#x27;],[
+[&#x27;Encounter record&#x27;,&#x27;Document what was actually obtained and performed.&#x27;,&#x27;Draft a note from approved information sources.&#x27;,&#x27;Correct fabrication, omitted uncertainty and attribution errors before signing.&#x27;,&#x27;Record relevant history|Record actual examination|Describe diagnostic reasoning|Document treatment response|Record disposition rationale&#x27;],
+[&#x27;Orders &amp; prescriptions&#x27;,&#x27;Turn the clinical plan into clear executable instructions.&#x27;,&#x27;Draft orders for review and flag conflicting entries.&#x27;,&#x27;Verify patient, indication and all order details before authorization.&#x27;,&#x27;Confirm correct patient chart|Enter intended tests|Specify medication instructions|Review duplicate or conflicting orders|Cancel superseded orders&#x27;],
+[&#x27;Critical events&#x27;,&#x27;Record high-stakes actions and conversations.&#x27;,&#x27;Assemble a timestamped draft from verified events.&#x27;,&#x27;Check timestamps and do not claim services or findings that did not occur.&#x27;,&#x27;Document critical care performed|Complete procedure documentation|Record consultant discussions|Document consent or refusal|Record handoff responsibility&#x27;],
+[&#x27;Coding integrity&#x27;,&#x27;Support accurate representation of completed care.&#x27;,&#x27;Suggest codes based on signed documentation.&#x27;,&#x27;Validate with coding staff; never fabricate complexity to increase reimbursement.&#x27;,&#x27;Describe problems addressed|Document data reviewed|Record management risk|Clarify ambiguous diagnoses|Respond to legitimate coding queries&#x27;],
+[&#x27;Shift closeout&#x27;,&#x27;Finish or explicitly transfer remaining responsibilities.&#x27;,&#x27;Produce an unfinished-work list from known actions.&#x27;,&#x27;Verify ownership and communicate unresolved risk before leaving.&#x27;,&#x27;Review unsigned notes|Reconcile open orders|Hand off pending results|Identify unresolved callbacks|Confirm patient ownership&#x27;]
+]],
+[&#x27;Run the ED&#x27;,&#x27;Department operations, safety &amp; learning&#x27;,&#x27;Contribute to a functioning emergency care system during the shift.&#x27;,[&#x27;boarding&#x27;,&#x27;infection&#x27;,&#x27;milestones&#x27;,&#x27;update&#x27;],[
+[&#x27;Flow &amp; capacity&#x27;,&#x27;Coordinate with nursing and hospital leaders on constraints.&#x27;,&#x27;Forecast demand and highlight observed bottlenecks.&#x27;,&#x27;Review operational tradeoffs and protect access for high-risk patients.&#x27;,&#x27;Review bed and staffing constraints|Coordinate patient placement|Escalate boarding delays|Address ambulance arrival pressure|Communicate capacity concerns&#x27;],
+[&#x27;Safety &amp; quality&#x27;,&#x27;Identify harm, learn and improve care.&#x27;,&#x27;Organize incident timelines and help classify themes.&#x27;,&#x27;Verify facts and lead fair clinical review.&#x27;,&#x27;Report safety events|Escalate equipment failure|Identify near misses|Participate in case review|Follow up improvement actions&#x27;],
+[&#x27;Surge &amp; disaster&#x27;,&#x27;Adapt to major incidents and infrastructure disruption.&#x27;,&#x27;Compile situational updates and resource requests.&#x27;,&#x27;Follow incident command and authorized clinical allocation policies.&#x27;,&#x27;Activate incident procedures|Coordinate surge triage|Identify resource shortages|Use downtime workflows|Coordinate external response&#x27;],
+[&#x27;Public health&#x27;,&#x27;Recognize threats affecting patients beyond this encounter.&#x27;,&#x27;Surface reporting workflows and aggregate approved surveillance data.&#x27;,&#x27;Verify reportability and protect identifiable information.&#x27;,&#x27;Identify reportable illness|Notify infection prevention|Recognize unusual clusters|Offer appropriate prevention services|Coordinate public-health follow-up&#x27;],
+[&#x27;Teaching &amp; sustainable practice&#x27;,&#x27;Support safe supervision and continued learning.&#x27;,&#x27;Retrieve evidence and draft teaching material with citations.&#x27;,&#x27;Appraise sources, supervise clinical care and recognize fatigue.&#x27;,&#x27;Teach at the bedside|Observe trainee performance|Provide actionable feedback|Look up a focused clinical question|Recognize fatigue or overload|Arrange safe coverage when needed&#x27;]
+]]
+];
+
+const root=document.getElementById(&#x27;em-atlas&#x27;);
+const colors=[&#x27;#53d8ef&#x27;,&#x27;#ff937e&#x27;,&#x27;#8bb6ff&#x27;,&#x27;#aa9aff&#x27;,&#x27;#57d5b1&#x27;,&#x27;#f0c17a&#x27;,&#x27;#67d8ed&#x27;,&#x27;#b7a2f6&#x27;,&#x27;#65cfa3&#x27;,&#x27;#ed9fba&#x27;,&#x27;#8bb5e8&#x27;,&#x27;#acc77d&#x27;];
+const tree={id:&#x27;all&#x27;,name:&#x27;Emergency medicine&#x27;,short:&#x27;Full map&#x27;,desc:&#x27;A complete-shift perspective: immediate care, evolving decisions and the work around the patient.&#x27;,children:[],sources:[&#x27;model&#x27;,&#x27;milestones&#x27;,&#x27;ai&#x27;]};
+const nodes=new Map([[tree.id,tree]]);
+domains.forEach((d,i)=&gt;{
+ const cat={id:`d${i}`,short:d[0],name:d[1],desc:d[2],sources:d[3],color:colors[i],parent:tree,children:[]};nodes.set(cat.id,cat);tree.children.push(cat);
+ d[4].forEach((w,j)=&gt;{
+  const workflow={id:`d${i}w${j}`,short:w[0],name:w[0],desc:w[1],ai:w[2],human:w[3],sources:d[3],color:cat.color,parent:cat,children:[]};nodes.set(workflow.id,workflow);cat.children.push(workflow);
+  w[4].split(&#x27;|&#x27;).forEach((label,k)=&gt;{const n={id:`d${i}w${j}t${k}`,name:label,short:label,desc:`Individual action within ${w[0].toLowerCase()}.`,sources:d[3],color:cat.color,parent:workflow,children:[]};nodes.set(n.id,n);workflow.children.push(n);});
+ });
+});
+const totals={domains:tree.children.length,workflows:domains.reduce((s,d)=&gt;s+d[4].length,0),tasks:[...nodes.values()].filter(n=&gt;!n.children.length).length};
+const q=s=&gt;root.querySelector(s);const esc=s=&gt;String(s).replace(/[&amp;&lt;&gt;&quot;&#x27;]/g,c=&gt;({&#x27;&amp;&#x27;:&#x27;&amp;amp;&#x27;,&#x27;&lt;&#x27;:&#x27;&amp;lt;&#x27;,&#x27;&gt;&#x27;:&#x27;&amp;gt;&#x27;,&#x27;&quot;&#x27;:&#x27;&amp;quot;&#x27;,&quot;&#x27;&quot;:&#x27;&amp;#39;&#x27;}[c]));
+const heatTypes = {
+ P: [0,&#x27;Hands-on care&#x27;,&#x27;The clinician or team performs the physical action. AI could assist preparation or recording.&#x27;],
+ H: [0,&#x27;Direct human interaction&#x27;,&#x27;The task depends on direct observation, trust or an accountable conversation. AI could help prepare for it.&#x27;],
+ J: [1,&#x27;Clinical interpretation&#x27;,&#x27;AI could surface relevant findings or alternatives. A clinician must interpret them in context and decide how to act.&#x27;],
+ S: [1,&#x27;Coordination&#x27;,&#x27;AI could organize the next steps or flag an open request. A team member must confirm the plan and who owns it.&#x27;],
+ D: [2,&#x27;Drafting and documentation&#x27;,&#x27;AI could draft much of the written output from verified inputs. A clinician must correct omissions and approve the record.&#x27;],
+ R: [2,&#x27;Information retrieval and comparison&#x27;,&#x27;AI could retrieve, compare or track much of the relevant information. A clinician must verify the source and act on the result.&#x27;]
+};
+const heatAssignments = [
+ &#x27;SRRHS HHHSS RJSJJ HHHSS SSHSS&#x27;,
+ &#x27;JPJJPJ JJPJJJ SHJPJJ PPSPPS JJSJJJ&#x27;,
+ &#x27;HHHHH RRRRH JHRRH HPPPP HSSHS&#x27;,
+ &#x27;DJJJJ JJJJJJ JJJ RJS&#x27;.replace(&#x27;JJJ R&#x27;,&#x27;JJJR&#x27;)+&#x27; JPJJRD JJRJSS&#x27;,
+ &#x27;JJJJJ SJJJJ JJJJJ JJJJSJ JJJJJJ JJJJJJ&#x27;,
+ &#x27;JHSPJ PPPPP PPPPPH JPSPPJ JJDHS&#x27;,
+ &#x27;RH HJJ&#x27;.replaceAll(&#x27; &#x27;,&#x27;&#x27;)+&#x27; JHSJJ JJHJJ SRPPHS RJRRS&#x27;,
+ &#x27;HHSHH HHHHJD JSHSH RRHPHH HSHHHH&#x27;,
+ &#x27;JJJJH HJDSHS SRRSS SSPJRD RRRSD&#x27;,
+ &#x27;PJJHJS HHHJJ HJJJPS HJHSJH HSHSSJ&#x27;,
+ &#x27;DDDDD HDDRJ DDDDD DDRJD RRSRS&#x27;,
+ &#x27;RSSSS DSSJR SSRSS JSRSS HHH RHS&#x27;.replace(&#x27;HHH RHS&#x27;,&#x27;HHHRHS&#x27;)
+];
+const heatBands=[&#x27;Limited&#x27;,&#x27;Moderate&#x27;,&#x27;Substantial&#x27;];
+const heatColors=[&#x27;#263847&#x27;,&#x27;#478891&#x27;,&#x27;#a2fff0&#x27;];
+function assignHeat(node){
+ if(node.children.length){
+   const counts=[0,0,0];
+   node.children.forEach(child=&gt;assignHeat(child).forEach((count,i)=&gt;counts[i]+=count));
+   node.heatCounts=counts;
+   node.heat=Math.round((counts[1]+2*counts[2])/counts.reduce((a,b)=&gt;a+b));
+ }else{
+   const [,domain,flow,task]=node.id.match(/^d(\d+)w(\d+)t(\d+)$/);
+   const code=heatAssignments[domain].split(&#x27; &#x27;)[flow][task];
+   node.heatType=heatTypes[code];node.heat=node.heatType[0];
+   node.heatCounts=[0,0,0];node.heatCounts[node.heat]=1;
+ }
+ return node.heatCounts;
+}
+assignHeat(tree);
+
+const shiftExamples = {
+  &quot;d0w0t1&quot;: &quot;On a stroke alert, AI lays out when the patient was last seen well, when a witness noticed weakness, and when EMS arrived. You verify the witness’s account before using the timeline.&quot;,
+  &quot;d0w0t2&quot;: &quot;When EMS hands over a patient with wheezing, AI compares the run sheet with the ED medication record and flags a nebulizer listed twice. You confirm what was actually given.&quot;,
+  &quot;d0w2t0&quot;: &quot;Before your first assessment, AI surfaces the triage nurse’s note about a brief collapse that the chief complaint “wrist injury” leaves out. You ask the patient about the event.&quot;,
+  &quot;d2w1t0&quot;: &quot;For a patient labeled as having heart failure, AI finds the original cardiology assessment and links the later note questioning that diagnosis. You decide what belongs in today’s history.&quot;,
+  &quot;d2w1t1&quot;: &quot;AI places today’s creatinine beside dated prior values so you can assess whether the change is new.&quot;,
+  &quot;d2w1t2&quot;: &quot;For abdominal pain after a recent admission, AI retrieves the operative report, procedure date and surgeon’s contact information for your review.&quot;,
+  &quot;d2w1t3&quot;: &quot;When a patient returns with migraine, AI locates the last visit’s medications and reassessment note so you can ask which treatment actually helped.&quot;,
+  &quot;d2w2t2&quot;: &quot;After a fall, AI flags that an old note says apixaban was stopped but a recent discharge list still includes it. You confirm current use and last dose.&quot;,
+  &quot;d2w2t3&quot;: &quot;For new dizziness, AI compares the discharge list against the prior clinic list and highlights a newly added blood pressure medication. You verify the change with the patient.&quot;,
+  &quot;d3w0t0&quot;: &quot;AI drafts a one-sentence summary of sudden breathlessness after recent surgery using your recorded findings. You edit the timing and acuity before presenting the case.&quot;,
+  &quot;d3w2t3&quot;: &quot;For chest discomfort, AI retrieves the last ECG and aligns it with today’s tracing. You inspect both to decide whether a conduction abnormality is new.&quot;,
+  &quot;d3w3t4&quot;: &quot;AI highlights a fracture newly described in the final radiology report and links the preliminary read. You verify the discrepancy and decide who needs to be contacted.&quot;,
+  &quot;d3w3t5&quot;: &quot;After a bedside scan, AI pairs the saved clips with your dictated findings and drafts the study note. You confirm patient identity, views and interpretation before archiving.&quot;,
+  &quot;d3w4t2&quot;: &quot;AI arranges serial troponin results by collection time and assay, marking a pending specimen. You interpret the trend in the context of symptoms and ECG findings.&quot;,
+  &quot;d5w4t2&quot;: &quot;After difficult IV placement, AI drafts the site, number of attempts and ultrasound use from your dictation. It leaves unreported details blank for you to check.&quot;,
+  &quot;d6w0t0&quot;: &quot;AI displays respiratory rate, oxygen saturation and oxygen support together across reassessments. You check the patient when saturation looks stable but support has increased.&quot;,
+  &quot;d6w3t1&quot;: &quot;For a patient boarding overnight, AI compares their verified home medication list with active orders and flags an apparent omission for review with the admitting team.&quot;,
+  &quot;d6w4t0&quot;: &quot;After a resuscitation, AI summarizes what changed for your other patients while you were away, linking each update to its result or nursing note. You set priorities.&quot;,
+  &quot;d6w4t2&quot;: &quot;AI lists a pending CT read, an unanswered consult and a repeat exam you planned, with patient identifiers and due times for you to verify.&quot;,
+  &quot;d6w4t3&quot;: &quot;When you return from a trauma activation, AI shows where the interrupted discharge plan stood, including a drafted prescription that still needs your signature.&quot;,
+  &quot;d7w1t5&quot;: &quot;After a patient declines observation, AI drafts the alternatives discussed, the patient’s stated preference and the agreed follow-up. You correct it against the conversation.&quot;,
+  &quot;d7w3t0&quot;: &quot;For an unconscious patient, AI locates the signed proxy form and flags a different person listed as emergency contact. You verify the document’s applicability and the surrogate’s authority.&quot;,
+  &quot;d7w3t1&quot;: &quot;AI retrieves a prior goals-of-care note and a more recent directive, showing dates and original wording. You reconcile them with the patient or authorized surrogate.&quot;,
+  &quot;d8w1t2&quot;: &quot;For a patient going home in a splint, AI turns your chosen warning signs into plain language and flags any missing contact instructions. You review them and check understanding.&quot;,
+  &quot;d8w2t1&quot;: &quot;Before an ICU handoff, AI drafts a short severity summary with the latest oxygen requirement and blood pressure trend. You verify both and communicate urgency directly.&quot;,
+  &quot;d8w2t2&quot;: &quot;For an admission after an asthma exacerbation, AI pairs each recorded treatment with the next respiratory assessment. You confirm the sequence during handoff.&quot;,
+  &quot;d8w3t4&quot;: &quot;For transfer after trauma, AI assembles a manifest of imaging, reports and medications and flags a missing image series. Staff verify the recipient and confirm receipt.&quot;,
+  &quot;d8w3t5&quot;: &quot;AI drafts the transfer note from your documented reason, receiving service and transport plan. You verify acceptance and the risks and benefits discussed.&quot;,
+  &quot;d8w4t0&quot;: &quot;AI matches a newly finalized urine culture with the discharge prescription and queues it for review. You assess the clinical significance before changing treatment.&quot;,
+  &quot;d8w4t1&quot;: &quot;During callback duty, AI finds a new finding in the final CT report and checks whether a prior callback is documented. You review the report and act on it.&quot;,
+  &quot;d8w4t2&quot;: &quot;AI flags a radiologist’s incidental nodule follow-up recommendation missing from the discharge paperwork. You verify the recommendation and assign follow-up.&quot;,
+  &quot;d8w4t4&quot;: &quot;After two unsuccessful calls about a result, AI drafts a dated contact log from the recorded attempts. You confirm the entries and choose the next outreach step.&quot;,
+  &quot;d10w0t0&quot;: &quot;AI drafts the history of a fall, attributing the loss-of-consciousness report to the witness. You confirm the source and correct the timeline.&quot;,
+  &quot;d10w0t1&quot;: &quot;From your dictated wrist exam, AI records tenderness and intact sensation while leaving unmentioned findings blank. You review the note before signing.&quot;,
+  &quot;d10w0t2&quot;: &quot;AI organizes your dictated reasons for considering pulmonary embolism and your rationale for the testing plan. You edit the reasoning to reflect your actual assessment.&quot;,
+  &quot;d10w0t3&quot;: &quot;AI drafts a reassessment sentence linking the recorded analgesic time to the patient’s subsequent pain report. You confirm what changed.&quot;,
+  &quot;d10w0t4&quot;: &quot;AI drafts your stated reasons for observation, including persistent symptoms and the planned reassessment. You verify that it accurately explains the disposition decision.&quot;,
+  &quot;d10w1t1&quot;: &quot;When you request a repeat blood count, AI prepares an unsigned order with the intended timing. You check the chart, test and timing before signing.&quot;,
+  &quot;d10w1t2&quot;: &quot;AI converts your chosen prescription into patient-facing directions and highlights a mismatch between the draft and signed order. You reconcile them before discharge.&quot;,
+  &quot;d10w1t3&quot;: &quot;AI flags matching imaging orders placed at triage and after rooming. You verify whether either was performed before canceling a duplicate.&quot;,
+  &quot;d10w2t0&quot;: &quot;After a complex resuscitation, AI organizes the interventions and reassessments you documented. You verify the services and personally confirm any reported critical-care time.&quot;,
+  &quot;d10w2t1&quot;: &quot;After laceration repair, AI drafts a procedure note from your confirmed wound location, closure material and aftercare plan. You add missing details before signing.&quot;,
+  &quot;d10w2t2&quot;: &quot;After a surgical consult, AI drafts the named consultant, question, recommendation and next action from your dictation. You check the plan against the actual discussion.&quot;,
+  &quot;d10w2t3&quot;: &quot;AI drafts a refusal note using the patient’s own recorded concerns and the alternatives you discussed. You verify the account and document your capacity assessment.&quot;,
+  &quot;d10w2t4&quot;: &quot;AI drafts a sign-out entry naming the receiving physician and the pending scan. You confirm that the receiver accepted responsibility.&quot;,
+  &quot;d10w3t0&quot;: &quot;AI creates a draft list of problems addressed during the visit and flags copied historical diagnoses for your review before signing.&quot;,
+  &quot;d10w3t1&quot;: &quot;AI assembles links to the outside discharge summary and labs referenced in your note. You confirm which records you actually reviewed.&quot;,
+  &quot;d10w3t2&quot;: &quot;AI retrieves your documented discussion of admission versus discharge and drafts it into the decision-making section. You verify the risks you actually considered.&quot;,
+  &quot;d10w3t4&quot;: &quot;When a coder asks about a procedure, AI retrieves the signed note and drafts a response quoting the relevant finding. You check it and clarify any uncertainty.&quot;,
+  &quot;d10w4t0&quot;: &quot;At shift end, AI lists unsigned notes and highlights which still lack a reassessment. You open each chart before signing.&quot;,
+  &quot;d10w4t1&quot;: &quot;Before sign-out, AI groups outstanding orders by patient and flags an order still active after transfer. You verify whether it should continue.&quot;,
+  &quot;d10w4t3&quot;: &quot;AI finds final results in the callback queue without a documented patient contact or named owner. You reconcile the list with the oncoming team.&quot;,
+  &quot;d11w0t0&quot;: &quot;AI summarizes staffed monitored beds from the bed board and the current staffing sheet, flagging a mismatch. You confirm actual capacity with the charge nurse.&quot;,
+  &quot;d11w1t0&quot;: &quot;After a medication near miss, AI drafts a timestamped incident narrative from verified entries. You check the chronology and add the team’s observations.&quot;,
+  &quot;d11w1t4&quot;: &quot;After a handoff review, AI lists agreed actions with owners and dates, then flags the overdue checklist revision for the next safety huddle.&quot;,
+  &quot;d11w2t2&quot;: &quot;During a surge, AI compares reported oxygen-device inventory with current use and flags a potential shortage. Staff verify stock before reallocating equipment.&quot;,
+  &quot;d11w3t2&quot;: &quot;AI flags an unusual concentration of similar gastrointestinal complaints in approved surveillance data. You check for duplicates and discuss the signal with infection prevention.&quot;,
+  &quot;d11w4t3&quot;: &quot;A trainee asks which patients an ED decision rule was studied in. AI retrieves the original validation study and highlights its exclusions. You check the paper together.&quot;
+};
+const saved=window.openai?.widgetState;let focus=nodes.get(saved?.privateContent?.focus)||tree;let inspected=nodes.get(saved?.modelContent?.selectedId)||focus;
+let highOnly=saved?.privateContent?.highOnly??true;
+function visibleChildren(n){return highOnly?n.children.filter(c=&gt;c.heatCounts[2]&gt;0):n.children;}
+let heatOn=saved?.privateContent?.heatOn??true;
+let camera={k:1,x:0,y:0,...saved?.privateContent?.camera};const geometry=new Map();let dragging=false,suppressClick=false,framePending=false,saveTimer;
+function chain(n){const a=[];while(n){a.unshift(n);n=n.parent;}return a;}
+function descendants(n){return n.children.reduce((s,c)=&gt;s+(c.children.length?descendants(c):1),0);}
+function save(){window.openai?.setWidgetState?.({modelContent:{selectedId:inspected.id,selectedTask:inspected.name,path:chain(inspected).map(n=&gt;n.name)},privateContent:{highOnly,heatOn,focus:focus.id,camera:{...camera}}})?.catch(()=&gt;{});}
+function linkList(ids){return [...new Set(ids)].map(id=&gt;`&lt;a href=&quot;${esc(sources[id][1])}&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;${esc(sources[id][0])} ↗&lt;/a&gt;`).join(&#x27;&#x27;);}
+function detail(n){
+ inspected=n;const p=chain(n);const w=n.ai?n:n.parent?.ai?n.parent:null;
+ let content=`&lt;div class=&quot;em-summary&quot;&gt;&lt;div class=&quot;em-node-path&quot;&gt;${p.length===1?&#x27;THE FULL SHIFT&#x27;:p.slice(1,-1).map(a=&gt;esc(a.name)).join(&#x27; / &#x27;)||&#x27;CORE DOMAIN&#x27;}&lt;/div&gt;&lt;h2&gt;${esc(n.name)}&lt;/h2&gt;&lt;p&gt;${esc(n.desc)}&lt;/p&gt;`;
+ if(n===tree){content+=`&lt;span class=&quot;em-tag&quot;&gt;${totals.domains} DOMAINS · ${totals.workflows} WORKFLOWS · ${totals.tasks} TASKS&lt;/span&gt;`;}
+ else{content+=`&lt;span class=&quot;em-tag&quot;&gt;${n.children.length?`${n.children.length} BRANCHES · ${descendants(n)} TASKS`:&#x27;INDIVIDUAL ACTION&#x27;}&lt;/span&gt;`;}
+ if(n.children.length&amp;&amp;n!==focus)content+=`&lt;br&gt;&lt;button type=&quot;button&quot; class=&quot;em-open&quot; data-open=&quot;${n.id}&quot;&gt;Center this branch →&lt;/button&gt;`;
+ if(shiftExamples[n.id])content+=&#x27;&lt;h3 style=&quot;margin-top:18px&quot;&gt;ON-SHIFT EXAMPLE&lt;/h3&gt;&lt;p&gt;&#x27;+esc(shiftExamples[n.id])+&#x27;&lt;/p&gt;&#x27;;
+ content+=&#x27;&lt;/div&gt;&#x27;;
+ if(w){content+=`&lt;div class=&quot;em-detail-block&quot;&gt;&lt;h3&gt;AI OPPORTUNITY · PROPOSED&lt;/h3&gt;&lt;p&gt;${esc(w.ai)}&lt;/p&gt;${w!==n?&#x27;&lt;span class=&quot;em-tag&quot;&gt;WORKFLOW-LEVEL OPPORTUNITY&lt;/span&gt;&#x27;:&#x27;&#x27;}&lt;/div&gt;&lt;div class=&quot;em-detail-block human&quot;&gt;&lt;h3&gt;HUMAN JUDGMENT &amp; OVERSIGHT&lt;/h3&gt;&lt;p&gt;${esc(w.human)}&lt;/p&gt;&lt;/div&gt;`;}
+ else{content+=`&lt;div class=&quot;em-detail-block&quot;&gt;&lt;h3&gt;${n===tree?&#x27;READ THE RINGS&#x27;:&#x27;EXPLORE THE OUTER RINGS&#x27;}&lt;/h3&gt;&lt;p&gt;${n===tree?&#x27;Point toward a branch and scroll to magnify it. Workflow and task labels appear as space opens up. Drag to explore nearby branches; scroll back to recover the full circle.&#x27;:&#x27;Scroll toward the outer segments to reveal workflows and individual actions. Hover or tap a segment for its AI opportunity and human checkpoint.&#x27;}&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;em-detail-block human&quot;&gt;&lt;h3&gt;PHYSICIAN-LED CARE&lt;/h3&gt;&lt;p&gt;AI may help organize information and support tasks. Clinicians retain responsibility for examination, clinical decisions, interventions and communication.&lt;/p&gt;&lt;/div&gt;`;}
+ content+=`&lt;div class=&quot;em-detail-block&quot;&gt;&lt;h3&gt;BRANCH REFERENCES&lt;/h3&gt;&lt;div class=&quot;em-source-links&quot;&gt;${linkList(n.sources)}&lt;/div&gt;&lt;p style=&quot;font-size:11px;margin-top:12px&quot;&gt;References support the topic. Task breakdown and AI annotations are an original synthesis.&lt;/p&gt;${w?`&lt;div class=&quot;em-source-links&quot;&gt;${linkList([&#x27;ai&#x27;,&#x27;stack&#x27;])}&lt;/div&gt;`:&#x27;&#x27;}&lt;/div&gt;`;
+ if(heatOn){
+ const explanation=n.heatType?n.heatType[2]:n.heatCounts.map((count,i)=&gt;count+&#x27; &#x27;+heatBands[i].toLowerCase()).join(&#x27; · &#x27;)+&#x27;. Branch shade is the rounded average of its tasks, weighted equally.&#x27;;
+ const heading=n.heatType?heatBands[n.heat]+&#x27; assistance · &#x27;+n.heatType[1]:&#x27;Task mix · &#x27;+heatBands[n.heat].toLowerCase()+&#x27; overall&#x27;;
+ content=content.replace(&#x27;&lt;/div&gt;&lt;div class=&quot;em-detail-block&quot;&gt;&#x27;,&#x27;&lt;/div&gt;&lt;div class=&quot;em-detail-block&quot;&gt;&lt;h3&gt;&#x27;+esc(heading)+&#x27;&lt;/h3&gt;&lt;p&gt;&#x27;+esc(explanation)+&#x27;&lt;/p&gt;&lt;small&gt;Qualitative design estimate&lt;/small&gt;&lt;/div&gt;&lt;div class=&quot;em-detail-block&quot;&gt;&#x27;);
+ }
+ q(&#x27;.em-detail-content&#x27;).innerHTML=content;
+ const b=q(&#x27;[data-open]&#x27;);if(b)b.onclick=()=&gt;navigate(n);
+}
+function polar(r,a,c){return[c+r*Math.cos(a),c+r*Math.sin(a)];}
+function path(r0,r1,a,b,c){const p1=polar(r1,a,c),p2=polar(r1,b,c),p3=polar(r0,b,c),p4=polar(r0,a,c);const large=b-a&gt;Math.PI?1:0;return`M${p1}A${r1},${r1} 0 ${large} 1 ${p2}L${p3}A${r0},${r0} 0 ${large} 0 ${p4}Z`;}
+function draw(){
+ const svg=q(&#x27;.em-wheel&#x27;),width=Math.max(240,Math.round(q(&#x27;.em-chart&#x27;).getBoundingClientRect().width));const c=width/2,R=width*.465;svg.setAttribute(&#x27;viewBox&#x27;,`0 0 ${width} ${width}`);svg.style.height=width+&#x27;px&#x27;;
+ const limit=(camera.k-1)*.5;camera.x=Math.max(-limit,Math.min(limit,camera.x));camera.y=Math.max(-limit,Math.min(limit,camera.y));
+ let parts=[`&lt;title&gt;Emergency medicine task hierarchy&lt;/title&gt;&lt;desc&gt;${totals.domains} domains, ${totals.workflows} workflows and ${totals.tasks} individual actions. Scroll to zoom, drag to pan; buttons provide keyboard navigation.&lt;/desc&gt;&lt;g transform=&quot;translate(${c+camera.x*width} ${c+camera.y*width}) scale(${camera.k}) translate(${-c} ${-c})&quot;&gt;`];
+ [.25,.52,.74,.95,1].forEach(k=&gt;parts.push(`&lt;circle cx=&quot;${c}&quot; cy=&quot;${c}&quot; r=&quot;${R*k}&quot; fill=&quot;none&quot; stroke=&quot;#28465a&quot; stroke-width=&quot;.7&quot; opacity=&quot;.6&quot;/&gt;`));
+ for(let i=0;i&lt;96;i++){const a=i*Math.PI/48;const p=polar(R*.978,a,c),t=polar(R*(i%8===0?1.012:.991),a,c);parts.push(`&lt;line x1=&quot;${p[0]}&quot; y1=&quot;${p[1]}&quot; x2=&quot;${t[0]}&quot; y2=&quot;${t[1]}&quot; stroke=&quot;#65cadd&quot; opacity=&quot;${i%8===0?.65:.2}&quot;/&gt;`);}
+ svg.classList.toggle(&#x27;heat-active&#x27;,heatOn);q(&#x27;.em-scale&#x27;).hidden=!heatOn;q(&#x27;.em-heat-switch&#x27;).checked=heatOn;
+ const rings=[[.28,.51],[.55,.73],[.77,.94]];
+ function sector(n,a,b,depth,index){if(depth&gt;2)return;const [lo,hi]=rings[depth];const gap=Math.min(.015,(b-a)*.13);const aa=a+gap,bb=b-gap;const mid=(a+b)/2;parts.push(`&lt;path class=&quot;em-arc&quot; data-node=&quot;${n.id}&quot; d=&quot;${path(R*lo,R*hi,aa,bb,c)}&quot; fill=&quot;${heatOn?heatColors[n.heat]:n.color}&quot; fill-opacity=&quot;${heatOn?1:depth===0?.23:depth===1?.14:.21}&quot; stroke=&quot;${heatOn?&#x27;#8aabb4&#x27;:n.color}&quot; stroke-opacity=&quot;${depth===0?.75:.38}&quot; stroke-width=&quot;.8&quot;&gt;&lt;title&gt;${esc(shiftExamples[n.id]?n.name+&#x27; — &#x27;+shiftExamples[n.id]:n.name)}&lt;/title&gt;&lt;/path&gt;`);
+ const radius=R*(lo+hi)/2,arc=(bb-aa)*radius*camera.k;let label=n.short;const pos=polar(radius,mid,c);geometry.set(n.id,{x:(pos[0]-c)/width,y:(pos[1]-c)/width,depth});
+ if(depth===0&amp;&amp;width*camera.k&lt;430)label=String(index+1).padStart(2,&#x27;0&#x27;);
+ const radial=depth&gt;0;const available=radial?R*(hi-lo)*camera.k-12:arc-5;const maxChars=Math.floor(available/6.2);
+ if(maxChars&gt;=3&amp;&amp;(depth===0||arc&gt;=17)){
+ if(label.length&gt;maxChars)label=label.slice(0,Math.max(2,maxChars-1))+&#x27;…&#x27;;let rot=mid*180/Math.PI+(radial?0:90);rot=((rot%360)+360)%360;if(rot&gt;90&amp;&amp;rot&lt;270)rot+=180;
+ parts.push(`&lt;text x=&quot;${pos[0]}&quot; y=&quot;${pos[1]}&quot; style=&quot;font-size:${12/camera.k}px;fill:${heatOn&amp;&amp;n.heat&gt;0?&#x27;#04151c&#x27;:&#x27;var(--em-text)&#x27;}&quot; text-anchor=&quot;middle&quot; dominant-baseline=&quot;middle&quot; transform=&quot;rotate(${rot} ${pos[0]} ${pos[1]})&quot;&gt;${esc(label)}&lt;/text&gt;`);}
+ if(n.children.length&amp;&amp;depth&lt;2){const filtered=visibleChildren(n);const step=(b-a)/filtered.length;filtered.forEach((child,i)=&gt;sector(child,a+step*i,a+step*(i+1),depth+1,i));}
+ else{const dot=polar(R*.96,mid,c);parts.push(`&lt;circle cx=&quot;${dot[0]}&quot; cy=&quot;${dot[1]}&quot; r=&quot;${depth===2?1.2:2}&quot; fill=&quot;${heatOn?heatColors[n.heat]:n.color}&quot; opacity=&quot;.8&quot;/&gt;`);}
+ }
+ const children=visibleChildren(tree);const span=Math.PI*2/children.length;children.forEach((n,i)=&gt;sector(n,-Math.PI/2+i*span,-Math.PI/2+(i+1)*span,0,i));parts.push(&#x27;&lt;/g&gt;&#x27;);svg.innerHTML=parts.join(&#x27;&#x27;);
+ svg.querySelectorAll(&#x27;[data-node]&#x27;).forEach(el=&gt;{const n=nodes.get(el.getAttribute(&#x27;data-node&#x27;));el.onpointerenter=e=&gt;{if(!dragging&amp;&amp;e.pointerType!==&#x27;touch&#x27;)detail(n);};el.onclick=()=&gt;{if(!suppressClick){detail(n);save();}};});
+ const core=q(&#x27;.em-core&#x27;);core.style.left=(50+camera.x*100)+&#x27;%&#x27;;core.style.top=(50+camera.y*100)+&#x27;%&#x27;;core.style.transform=`translate(-50%,-50%) scale(${camera.k})`;core.setAttribute(&#x27;aria-label&#x27;,&#x27;Show full shift overview&#x27;);
+ q(&#x27;.em-zoom-level&#x27;).textContent=Math.round(camera.k*100)+&#x27;%&#x27;;
+}
+function renderNav(){
+ q(&#x27;.em-crumbs&#x27;).innerHTML=chain(focus).map(n=&gt;`&lt;button type=&quot;button&quot; data-crumb=&quot;${n.id}&quot;&gt;${esc(n===tree?&#x27;Full shift&#x27;:n.name)}&lt;/button&gt;`).join(&#x27;&lt;span aria-hidden=&quot;true&quot;&gt;/&lt;/span&gt;&#x27;);q(&#x27;.em-crumbs&#x27;).querySelectorAll(&#x27;button&#x27;).forEach(b=&gt;b.onclick=()=&gt;navigate(nodes.get(b.dataset.crumb)));
+ const children=visibleChildren(focus.children.length?focus:focus.parent);q(&#x27;.em-branch-heading&#x27;).textContent=focus===tree?&#x27;EXPLORE DOMAINS&#x27;:focus.parent===tree?&#x27;EXPLORE WORKFLOWS&#x27;:&#x27;INDIVIDUAL TASKS&#x27;;
+ q(&#x27;.em-branches&#x27;).innerHTML=children.map((n,i)=&gt;`&lt;button type=&quot;button&quot; data-branch=&quot;${n.id}&quot; style=&quot;--branch-color:${heatOn?heatColors[n.heat]:n.color}&quot; aria-label=&quot;${esc(n.name)}&quot;&gt;&lt;span class=&quot;em-dot&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;&lt;span&gt;${esc(focus===tree?String(i+1).padStart(2,&#x27;0&#x27;)+&#x27; &#x27;+n.short:n.name)}&lt;/span&gt;${n.children.length?&#x27;&lt;small aria-hidden=&quot;true&quot;&gt;↗&lt;/small&gt;&#x27;:&#x27;&#x27;}&lt;/button&gt;`).join(&#x27;&#x27;);
+ q(&#x27;.em-branches&#x27;).querySelectorAll(&#x27;button&#x27;).forEach(b=&gt;{const n=nodes.get(b.dataset.branch);b.onclick=()=&gt;{if(n.children.length)navigate(n);else{detail(n);save();}};b.onpointerenter=e=&gt;{if(e.pointerType!==&#x27;touch&#x27;)detail(n);};b.onfocus=()=&gt;detail(n);});
+ q(&#x27;.em-count&#x27;).textContent=focus===tree?`${totals.tasks} TASKS`:`${descendants(focus)} TASKS`;
+ q(&#x27;.em-high-only&#x27;).checked=highOnly;
+ if(highOnly)q(&#x27;.em-count&#x27;).textContent=focus.heatCounts[2]+&#x27; OF &#x27;+(focus===tree?totals.tasks:descendants(focus))+&#x27; TASKS&#x27;;
+ q(&#x27;.em-caption&#x27;).innerHTML=&#x27;INNER: DOMAINS &lt;span&gt;→&lt;/span&gt; WORKFLOWS &lt;span&gt;→&lt;/span&gt; INDIVIDUAL TASKS&#x27;;
+}
+function navigate(n){focus=n.children.length?n:n.parent;const g=geometry.get(n.id);if(n===tree)camera={k:1,x:0,y:0};else if(g){const k=g.depth===0?2.8:g.depth===1?6:10;camera={k,x:-g.x*k,y:-g.y*k};}renderNav();draw();detail(n);save();}
+q(&#x27;.em-home&#x27;).onclick=()=&gt;navigate(tree);q(&#x27;.em-core&#x27;).onclick=()=&gt;{if(!suppressClick)navigate(tree);};
+function refreshCamera(){if(!framePending){framePending=true;requestAnimationFrame(()=&gt;{framePending=false;draw();});}clearTimeout(saveTimer);saveTimer=setTimeout(save,220);}
+function zoomAt(factor,px,py){const w=q(&#x27;.em-chart&#x27;).getBoundingClientRect().width;const k=Math.max(1,Math.min(12,camera.k*factor));const ratio=k/camera.k;camera.x=(px/w-.5)*(1-ratio)+camera.x*ratio;camera.y=(py/w-.5)*(1-ratio)+camera.y*ratio;camera.k=k;if(k===1)camera.x=camera.y=0;refreshCamera();}
+q(&#x27;.em-chart&#x27;).addEventListener(&#x27;wheel&#x27;,e=&gt;{e.preventDefault();const r=q(&#x27;.em-chart&#x27;).getBoundingClientRect();const delta=e.deltaY*(e.deltaMode===1?16:e.deltaMode===2?r.height:1);zoomAt(Math.exp(-Math.max(-250,Math.min(250,delta))*.003),e.clientX-r.left,e.clientY-r.top);},{passive:false});
+q(&#x27;.em-plus&#x27;).onclick=()=&gt;{const w=q(&#x27;.em-chart&#x27;).getBoundingClientRect().width;zoomAt(1.6,w/2,w/2);};
+q(&#x27;.em-minus&#x27;).onclick=()=&gt;{const w=q(&#x27;.em-chart&#x27;).getBoundingClientRect().width;zoomAt(1/1.6,w/2,w/2);};
+const pointers=new Map();let gesture=null;const chart=q(&#x27;.em-chart&#x27;);
+function beginGesture(){const pts=[...pointers.values()];gesture=pts.length&gt;=2?{x:(pts[0].x+pts[1].x)/2,y:(pts[0].y+pts[1].y)/2,d:Math.hypot(pts[0].x-pts[1].x,pts[0].y-pts[1].y)}:pts[0]?{...pts[0]}:null;}
+chart.addEventListener(&#x27;pointerdown&#x27;,e=&gt;{if(e.button!==0)return;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});chart.setPointerCapture(e.pointerId);suppressClick=false;beginGesture();});
+chart.addEventListener(&#x27;pointermove&#x27;,e=&gt;{if(!pointers.has(e.pointerId)||!gesture)return;const old=gesture;pointers.set(e.pointerId,{x:e.clientX,y:e.clientY});beginGesture();const dx=gesture.x-old.x,dy=gesture.y-old.y;if(Math.abs(dx)+Math.abs(dy)&gt;1||gesture.d){dragging=true;suppressClick=true;chart.classList.add(&#x27;is-dragging&#x27;);}if(!dragging)return;const r=chart.getBoundingClientRect();camera.x+=dx/r.width;camera.y+=dy/r.width;if(gesture.d&amp;&amp;old.d)zoomAt(gesture.d/old.d,gesture.x-r.left,gesture.y-r.top);else refreshCamera();});
+function endGesture(e){pointers.delete(e.pointerId);beginGesture();if(!pointers.size){dragging=false;chart.classList.remove(&#x27;is-dragging&#x27;);if(suppressClick){save();setTimeout(()=&gt;suppressClick=false,100);}else{const el=document.elementFromPoint(e.clientX,e.clientY)?.closest(&#x27;[data-node]&#x27;);if(el){detail(nodes.get(el.dataset.node));save();}}}}
+chart.addEventListener(&#x27;pointerup&#x27;,endGesture);chart.addEventListener(&#x27;pointercancel&#x27;,e=&gt;{pointers.delete(e.pointerId);beginGesture();dragging=false;chart.classList.remove(&#x27;is-dragging&#x27;);});
+q(&#x27;.em-method-toggle&#x27;).onclick=()=&gt;{const panel=q(&#x27;.em-method&#x27;);panel.hidden=!panel.hidden;q(&#x27;.em-method-toggle&#x27;).setAttribute(&#x27;aria-expanded&#x27;,String(!panel.hidden));q(&#x27;.em-method-toggle&#x27;).textContent=panel.hidden?&#x27;Research &amp; sources +&#x27;:&#x27;Research &amp; sources −&#x27;;};
+q(&#x27;.em-source-list&#x27;).innerHTML=Object.values(sources).map(s=&gt;`&lt;div&gt;&lt;a href=&quot;${esc(s[1])}&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;${esc(s[0])} ↗&lt;/a&gt;&lt;p&gt;${esc(s[2])}&lt;/p&gt;&lt;/div&gt;`).join(&#x27;&#x27;);
+q(&#x27;.em-high-only&#x27;).onchange=e=&gt;{highOnly=e.target.checked;navigate(tree);};
+q(&#x27;.em-heat-switch&#x27;).onchange=e=&gt;{heatOn=e.target.checked;renderNav();draw();detail(inspected);save();};
+if(highOnly&amp;&amp;!focus.heatCounts[2]){focus=tree;camera={k:1,x:0,y:0};}if(highOnly&amp;&amp;!inspected.heatCounts[2])inspected=focus;renderNav();draw();detail(inspected);new ResizeObserver(()=&gt;draw()).observe(q(&#x27;.em-chart&#x27;));
+window.addEventListener(&#x27;openai:set_globals&#x27;,e=&gt;{const st=e.detail?.globals?.widgetState;if(!st)return;highOnly=st.privateContent?.highOnly??true;heatOn=st.privateContent?.heatOn??true;focus=nodes.get(st.privateContent?.focus)||tree;camera={k:1,x:0,y:0,...st.privateContent?.camera};let selected=nodes.get(st.modelContent?.selectedId)||focus;if(highOnly&amp;&amp;!focus.heatCounts[2]){focus=tree;camera={k:1,x:0,y:0};}if(highOnly&amp;&amp;!selected.heatCounts[2])selected=focus;renderNav();draw();detail(selected);});
+})();
+&lt;/script&gt;
+
+&lt;script&gt;
+(() =&gt; {
+  let positioningReady = window.FloatingUIDOM
+    ? Promise.resolve(window.FloatingUIDOM)
+    : null;
+  const loadScript = (src) =&gt; new Promise((resolve, reject) =&gt; {
+    const script = document.createElement(&quot;script&quot;);
+    script.src = src;
+    script.onload = resolve;
+    script.onerror = () =&gt; {
+      script.remove();
+      reject(new Error(&quot;Could not load tooltip positioning&quot;));
+    };
+    document.head.appendChild(script);
+  });
+  const loadPositioning = async () =&gt; {
+    const domUrl = &quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;;
+    const preload = document.createElement(&quot;link&quot;);
+    preload.rel = &quot;preload&quot;;
+    preload.as = &quot;script&quot;;
+    preload.href = domUrl;
+    document.head.appendChild(preload);
+    try {
+      if (window.FloatingUICore == null) {
+        await loadScript(&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;);
+      }
+      await loadScript(domUrl);
+      return window.FloatingUIDOM;
+    } finally {
+      preload.remove();
+    }
+  };
+  const getPositioning = () =&gt; positioningReady ??= loadPositioning().catch((error) =&gt; {
+    positioningReady = null;
+    throw error;
+  });
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+  let lastPointerWasTouch = false;
+  let pinnedByTouch = false;
+
+  const getTrigger = (event) =&gt; {
+    for (const target of event.composedPath()) {
+      if (target?.nodeType === Node.ELEMENT_NODE) {
+        const trigger = target.closest(&quot;[data-tooltip]&quot;);
+        if (trigger) return trigger;
+      }
+    }
+    return null;
+  };
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    pinnedByTouch = false;
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating, { computePosition, flip, offset, shift, size }) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    const request = positionRequest;
+    void getPositioning().then((positioning) =&gt; {
+      if (request !== positionRequest || !trigger.isConnected) return;
+      autoUpdateCleanup = positioning.autoUpdate(trigger, floating, () =&gt; {
+        updatePosition(trigger, floating, positioning);
+      });
+    }).catch(() =&gt; {
+      if (request === positionRequest) closeTooltip(false);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handlePointer = (event) =&gt; {
+    lastPointerWasTouch =
+      event.type === &quot;pointerdown&quot; &amp;&amp; event.pointerType === &quot;touch&quot;;
+  };
+  const handleTouchClick = (event) =&gt; {
+    const isTouch = event.pointerType === &quot;touch&quot; || lastPointerWasTouch;
+    lastPointerWasTouch = false;
+    if (!isTouch || event.detail === 0) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (
+      trigger == null ||
+      !trigger.isConnected ||
+      getContent(trigger).length === 0 ||
+      (pinnedByTouch &amp;&amp; activeTrigger === trigger)
+    ) {
+      if (pinnedByTouch) {
+        closeTooltip();
+      }
+      return;
+    }
+    openTooltip(trigger);
+    pinnedByTouch = activeTrigger === trigger;
+    window.setTimeout(() =&gt; {
+      if (activeTrigger === trigger &amp;&amp; !trigger.isConnected) {
+        closeTooltip(false);
+      }
+    }, 0);
+  };
+  const handleLeave = (event) =&gt; {
+    if (pinnedByTouch) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    lastPointerWasTouch = false;
+    const trigger = getTrigger(event);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handlers = {
+    pointerover: handlePointerOpen,
+    pointerdown: handlePointer,
+    pointercancel: handlePointer,
+    click: handleTouchClick,
+    pointerout: handleLeave,
+    focusin: handleFocusIn,
+    focusout: handleLeave,
+    keydown: handleKeyDown,
+    contextmenu: handleContextMenu,
+  };
+  const roots = new Map();
+  const handledEvents = new WeakSet();
+  const handleEvent = (event) =&gt; {
+    if (handledEvents.has(event)) return;
+    handledEvents.add(event);
+    handlers[event.type](event);
+  };
+  const discoverRoots = (node) =&gt; {
+    if (node.shadowRoot) listen(node.shadowRoot);
+    for (const element of node.querySelectorAll(&quot;*&quot;)) {
+      if (element.shadowRoot) listen(element.shadowRoot);
+    }
+  };
+  const listen = (root) =&gt; {
+    if (roots.has(root)) return;
+    for (const type of Object.keys(handlers)) root.addEventListener(type, handleEvent);
+    const observer = new window.MutationObserver((records) =&gt; {
+      for (const { addedNodes } of records) {
+        for (const node of addedNodes) {
+          if (node.nodeType === Node.ELEMENT_NODE) discoverRoots(node);
+        }
+      }
+      for (const [root, cleanup] of roots) {
+        if (root.host &amp;&amp; !root.host.isConnected) {
+          cleanup();
+          roots.delete(root);
+        }
+      }
+      if (activeTrigger &amp;&amp; !activeTrigger.isConnected) closeTooltip(false);
+    });
+    observer.observe(root, { childList: true, subtree: true });
+    roots.set(root, () =&gt; {
+      observer.disconnect();
+      for (const type of Object.keys(handlers)) root.removeEventListener(type, handleEvent);
+    });
+    discoverRoots(root);
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    lastPointerWasTouch = false;
+    for (const cleanup of roots.values()) cleanup();
+    roots.clear();
+    tooltip = null;
+  };
+
+  // Events between children of one shadow root never reach the document.
+  listen(document);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-tabs&quot;&gt;
+(() =&gt; {
+  const selector = &#x27;.nav[role=&quot;tablist&quot;] [role=&quot;tab&quot;]&#x27;;
+  const disabled = &#x27;:disabled,[aria-disabled=&quot;true&quot;]&#x27;;
+  const selectTab = (selected) =&gt; {
+    const panelId = selected.getAttribute(&quot;aria-controls&quot;);
+    for (const tab of selected.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;)) {
+      const active = tab === selected;
+      tab.classList.toggle(&quot;active&quot;, active);
+      tab.setAttribute(&quot;aria-selected&quot;, String(active));
+      const id = tab.getAttribute(&quot;aria-controls&quot;);
+      const panel = id &amp;&amp; document.getElementById(id);
+      if (panel != null) {
+        panel.hidden = id !== panelId;
+        if (!panel.hidden &amp;&amp; selected.id) {
+          panel.setAttribute(&quot;aria-labelledby&quot;, selected.id);
+        }
+      }
+    }
+  };
+  const interact = (event) =&gt; {
+    const tab = event.target?.closest?.(selector);
+    if (event.defaultPrevented || tab == null || tab.matches(disabled)) {
+      return;
+    }
+    if (event.type === &quot;click&quot;) {
+      selectTab(tab);
+      return;
+    }
+    const tabs = Array.from(
+      tab.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;),
+    ).filter((candidate) =&gt; !candidate.matches(disabled));
+    const current = tabs.indexOf(tab);
+    let next;
+    if (event.key === &quot;ArrowRight&quot; || event.key === &quot;ArrowDown&quot;) {
+      next = (current + 1) % tabs.length;
+    } else if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowUp&quot;) {
+      next = (current + tabs.length - 1) % tabs.length;
+    } else if (event.key === &quot;Home&quot;) {
+      next = 0;
+    } else if (event.key === &quot;End&quot;) {
+      next = tabs.length - 1;
+    } else {
+      return;
+    }
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next]);
+  };
+
+  for (const list of document.querySelectorAll(&#x27;.nav[role=&quot;tablist&quot;]&#x27;)) {
+    const selected =
+      list.querySelector(&#x27;[role=&quot;tab&quot;][aria-selected=&quot;true&quot;]&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;].active&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;]&#x27;);
+    if (selected != null) {
+      selectTab(selected);
+    }
+  }
+  document.addEventListener(&quot;click&quot;, interact);
+  document.addEventListener(&quot;keydown&quot;, interact);
+  window.addEventListener(&quot;pagehide&quot;, () =&gt; {
+    document.removeEventListener(&quot;click&quot;, interact);
+    document.removeEventListener(&quot;keydown&quot;, interact);
+  }, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-carousel&quot;&gt;
+  (() =&gt; {
+    for (const root of document.querySelectorAll(&quot;.viz-carousel&quot;)) {
+      const panels = Array.from(
+        root.querySelectorAll(&quot;:scope &gt; [data-variant]&quot;),
+      );
+      if (panels.length === 0) {
+        continue;
+      }
+      root.setAttribute(&quot;role&quot;, &quot;group&quot;);
+      panels.forEach((panel, index) =&gt; {
+        panel.hidden = index !== 0;
+        panel.setAttribute(&quot;role&quot;, &quot;group&quot;);
+        if (!panel.hasAttribute(&quot;aria-label&quot;)) {
+          panel.setAttribute(&quot;aria-label&quot;, panel.dataset.variant);
+        }
+      });
+      root.dataset.activeVariant = panels[0].dataset.variant;
+      if (panels.length === 1) {
+        continue;
+      }
+
+      const controls = document.createElement(&quot;div&quot;);
+      controls.className = &quot;viz-carousel-controls&quot;;
+      // Portable copy of the settings dropdown&#x27;s legacy glyph; no 14px icon-package preset matches it.
+      // https://github.com/openai/openai/blob/master/codex/codex-apps/webview/src/icons/chevron.svg
+      controls.innerHTML = `
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-previous cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+      &lt;details class=&quot;viz-carousel-picker&quot;&gt;
+        &lt;summary class=&quot;cursor-interaction&quot;&gt;
+          &lt;span class=&quot;viz-carousel-count tabular-nums&quot;&gt;&lt;/span&gt;
+          &lt;span class=&quot;viz-carousel-name&quot;&gt;&lt;/span&gt;
+          &lt;svg class=&quot;viz-carousel-caret&quot; width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 20 21&quot; fill=&quot;none&quot; aria-hidden=&quot;true&quot; focusable=&quot;false&quot;&gt;
+            &lt;path d=&quot;M15.2793 7.71101C15.539 7.45131 15.961 7.45131 16.2207 7.71101C16.4804 7.97071 16.4804 8.39272 16.2207 8.65242L10.4707 14.4024C10.211 14.6621 9.78902 14.6621 9.52932 14.4024L3.77932 8.65242L3.69436 8.54792C3.52385 8.28979 3.55205 7.93828 3.77932 7.71101C4.00659 7.48374 4.3581 7.45554 4.61623 7.62605L4.72073 7.71101L10 12.9903L15.2793 7.71101Z&quot; fill=&quot;currentColor&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;0.6&quot; /&gt;
+          &lt;/svg&gt;
+        &lt;/summary&gt;
+        &lt;div class=&quot;viz-carousel-options&quot;&gt;&lt;/div&gt;
+      &lt;/details&gt;
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-next cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;`;
+      const previous = controls.querySelector(&quot;.viz-carousel-previous&quot;);
+      const next = controls.querySelector(&quot;.viz-carousel-next&quot;);
+      const picker = controls.querySelector(&quot;.viz-carousel-picker&quot;);
+      const summary = picker.querySelector(&quot;summary&quot;);
+      const count = controls.querySelector(&quot;.viz-carousel-count&quot;);
+      const name = controls.querySelector(&quot;.viz-carousel-name&quot;);
+      const options = controls.querySelector(&quot;.viz-carousel-options&quot;);
+      const status = document.createElement(&quot;span&quot;);
+      status.className = &quot;sr-only&quot;;
+      status.setAttribute(&quot;role&quot;, &quot;status&quot;);
+      status.setAttribute(&quot;aria-live&quot;, &quot;polite&quot;);
+      status.setAttribute(&quot;aria-atomic&quot;, &quot;true&quot;);
+      previous.setAttribute(
+        &quot;aria-label&quot;,
+        root.dataset.previousLabel ?? &quot;Previous variant&quot;,
+      );
+      next.setAttribute(&quot;aria-label&quot;, root.dataset.nextLabel ?? &quot;Next variant&quot;);
+
+      let active = 0;
+      let mousePointerId = null;
+      let summaryPointerHandled = false;
+      summary.addEventListener(&quot;pointerdown&quot;, (event) =&gt; {
+        summaryPointerHandled =
+          event.pointerType === &quot;mouse&quot; &amp;&amp; event.button === 0 &amp;&amp; !event.ctrlKey;
+        if (!summaryPointerHandled) {
+          return;
+        }
+        event.preventDefault();
+        summary.focus({ preventScroll: true });
+        picker.open = !picker.open;
+        mousePointerId = picker.open ? event.pointerId : null;
+      });
+      summary.addEventListener(&quot;click&quot;, (event) =&gt; {
+        if (summaryPointerHandled &amp;&amp; event.detail &gt; 0) {
+          event.preventDefault();
+        }
+      });
+      const choices = panels.map((panel, index) =&gt; {
+        const choice = document.createElement(&quot;button&quot;);
+        choice.type = &quot;button&quot;;
+        choice.className = &quot;cursor-interaction&quot;;
+        choice.textContent = panel.dataset.variant;
+        choice.addEventListener(&quot;click&quot;, () =&gt; {
+          select(index);
+          summary.focus();
+        });
+        choice.addEventListener(&quot;pointerup&quot;, (event) =&gt; {
+          if (
+            picker.open &amp;&amp;
+            event.pointerType === &quot;mouse&quot; &amp;&amp;
+            event.button === 0 &amp;&amp;
+            event.pointerId === mousePointerId
+          ) {
+            choice.click();
+          }
+        });
+        options.appendChild(choice);
+        return choice;
+      });
+      const select = (index) =&gt; {
+        const changed = active !== index;
+        active = index;
+        panels.forEach((panel, position) =&gt; {
+          panel.hidden = position !== active;
+          choices[position].setAttribute(
+            &quot;aria-current&quot;,
+            String(position === active),
+          );
+        });
+        root.dataset.activeVariant = panels[active].dataset.variant;
+        count.textContent = `${active + 1} / ${panels.length}`;
+        name.textContent = panels[active].dataset.variant;
+        picker.open = false;
+        mousePointerId = null;
+        if (changed) {
+          status.textContent = `${count.textContent}: ${name.textContent}`;
+        }
+      };
+      previous.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + panels.length - 1) % panels.length),
+      );
+      next.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + 1) % panels.length),
+      );
+      picker.addEventListener(&quot;keydown&quot;, (event) =&gt; {
+        if (event.key === &quot;Escape&quot; &amp;&amp; picker.open) {
+          event.preventDefault();
+          picker.open = false;
+          mousePointerId = null;
+          summary.focus();
+          return;
+        }
+        if (event.altKey || event.ctrlKey || event.metaKey) {
+          return;
+        }
+        const index = choices.indexOf(document.activeElement);
+        let nextIndex;
+        if (event.key === &quot;ArrowDown&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + 1) % choices.length;
+        } else if (event.key === &quot;ArrowUp&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + choices.length - 1) % choices.length;
+        } else if (picker.open &amp;&amp; event.key === &quot;Home&quot;) {
+          nextIndex = 0;
+        } else if (picker.open &amp;&amp; event.key === &quot;End&quot;) {
+          nextIndex = choices.length - 1;
+        } else {
+          return;
+        }
+        event.preventDefault();
+        picker.open = true;
+        choices[nextIndex].focus();
+      });
+      picker.addEventListener(&quot;focusout&quot;, (event) =&gt; {
+        if (!picker.contains(event.relatedTarget)) {
+          picker.open = false;
+          mousePointerId = null;
+        }
+      });
+      const dismiss = (event) =&gt; {
+        if (!summary.contains(event.target)) {
+          mousePointerId = null;
+        }
+        if (!picker.contains(event.target)) {
+          picker.open = false;
+        }
+      };
+      const endPointerSelection = () =&gt; {
+        mousePointerId = null;
+      };
+      const sizePicker = () =&gt; {
+        root.style.setProperty(
+          &quot;--viz-carousel-picker-height&quot;,
+          `${picker.open ? options.offsetHeight : 0}px`,
+        );
+      };
+      picker.addEventListener(&quot;toggle&quot;, sizePicker);
+      window.addEventListener(&quot;resize&quot;, sizePicker);
+      document.addEventListener(&quot;pointerdown&quot;, dismiss);
+      document.addEventListener(&quot;pointerup&quot;, endPointerSelection);
+      document.addEventListener(&quot;pointercancel&quot;, endPointerSelection);
+      window.addEventListener(&quot;blur&quot;, endPointerSelection);
+      window.addEventListener(
+        &quot;pagehide&quot;,
+        () =&gt; {
+          document.removeEventListener(&quot;pointerdown&quot;, dismiss);
+          document.removeEventListener(&quot;pointerup&quot;, endPointerSelection);
+          document.removeEventListener(&quot;pointercancel&quot;, endPointerSelection);
+          window.removeEventListener(&quot;blur&quot;, endPointerSelection);
+          window.removeEventListener(&quot;resize&quot;, sizePicker);
+        },
+        { once: true },
+      );
+      root.append(controls, status);
+      select(0);
+    }
+  })();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+
+<script>(() => {
+  const frame = document.getElementById("codex-visualization");
+  if (!(frame instanceof HTMLIFrameElement)) {
+    return;
+  }
+  const isShare = document.documentElement.classList.contains(
+    "visualization-share-root",
+  );
+  let viewportHeight = globalThis.innerHeight;
+  let sizeFingerprint = null;
+  let sizeWriteTimeout;
+  let lastSize = null;
+  let pendingSize = null;
+  const storageKey = `codex:visualization-widget-state-v2:${JSON.stringify([
+    globalThis.location.pathname,
+    globalThis.location.search,
+  ])}`;
+  const sizeStorageKey = `${storageKey}:share-size-v1`;
+  const parseState = (serializedState) => {
+    if (
+      typeof serializedState !== "string" ||
+      new TextEncoder().encode(serializedState).length > 16 * 1024
+    ) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    /** @type {unknown} */
+    const state = JSON.parse(serializedState);
+    if (
+      state == null ||
+      typeof state !== "object" ||
+      Array.isArray(state) ||
+      ("imageIds" in state &&
+        (!Array.isArray(state.imageIds) || state.imageIds.length > 0))
+    ) {
+      throw new TypeError("Widget state must be a JSON object");
+    }
+    const storedState = { modelContent: null, privateContent: null, ...state };
+    const canonicalState = JSON.stringify(
+      storedState,
+      (_key, /** @type {unknown} */ value) => {
+        if (typeof value === "number" && !Number.isFinite(value)) {
+          throw new TypeError("Widget state must contain finite numbers");
+        }
+        return value;
+      },
+    );
+    if (new TextEncoder().encode(canonicalState).length > 16 * 1024) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    return storedState;
+  };
+  let storage = null;
+  let state = null;
+  try {
+    const localStorage = globalThis.localStorage;
+    const probeKey = `${storageKey}:probe`;
+    localStorage.setItem(probeKey, "1");
+    localStorage.removeItem(probeKey);
+    storage = localStorage;
+    const savedState = storage.getItem(storageKey);
+    if (savedState != null) {
+      try {
+        state = parseState(savedState);
+      } catch {
+        // Invalid saved state does not disable future writes.
+      }
+    }
+  } catch {
+    storage = null;
+  }
+  const persistSize = () => {
+    globalThis.clearTimeout(sizeWriteTimeout);
+    if (pendingSize == null) {
+      return;
+    }
+    try {
+      storage?.setItem(sizeStorageKey, pendingSize);
+    } catch {
+      // A denied or full cache must not affect the visualization.
+    }
+    pendingSize = null;
+  };
+  if (isShare) {
+    globalThis.addEventListener("pagehide", persistSize);
+  }
+  const initialGlobals = {
+    widgetState: state,
+    statePersistence: storage == null ? "none" : "local",
+  };
+
+  const channel = new MessageChannel();
+  channel.port1.addEventListener("message", (event) => {
+    const data = event.data;
+    if (typeof data !== "object" || data == null) {
+      return;
+    }
+    if (data.type === "widget-state-write") {
+      if (!Number.isSafeInteger(data.id) || data.id <= 0) {
+        return;
+      }
+      let ok = false;
+      try {
+        if (storage != null) {
+          const state = parseState(data.state);
+          storage.setItem(storageKey, JSON.stringify(state));
+          ok = true;
+        }
+      } catch {
+        // Storage denial, quota limits, and invalid state return a failed receipt.
+      }
+      channel.port1.postMessage({
+        type: "widget-state-result",
+        id: data.id,
+        ok,
+      });
+      return;
+    }
+    if (data.type === "height") {
+      const height = data.height;
+      if (
+        typeof height !== "number" ||
+        !Number.isFinite(height) ||
+        height < 0
+      ) {
+        return;
+      }
+      if (height <= 10_000) {
+        const width = isShare && storage != null ? frame.clientWidth : null;
+        frame.style.height = Math.ceil(height) + "px";
+        if (isShare && storage != null) {
+          const size = JSON.stringify({
+            fingerprint: sizeFingerprint,
+            width,
+            viewportHeight: globalThis.innerHeight,
+            dark: globalThis.matchMedia("(prefers-color-scheme: dark)").matches,
+            scale: globalThis.devicePixelRatio,
+            height: Math.ceil(height),
+          });
+          if (size !== lastSize) {
+            lastSize = size;
+            pendingSize = size;
+            globalThis.clearTimeout(sizeWriteTimeout);
+            sizeWriteTimeout = globalThis.setTimeout(persistSize, 100);
+          }
+        }
+      }
+      if (isShare) {
+        // Keep unusually tall content accessible without accepting an unbounded height.
+        if (height > 10_000 && Number.parseFloat(frame.style.height) === 0) {
+          frame.style.removeProperty("height");
+        }
+        frame.scrolling = height > 10_000 ? "auto" : "no";
+        document.documentElement.classList.add("visualization-share-ready");
+      }
+      return;
+    }
+    if (data.type === "scroll-to") {
+      const top = data.top;
+      if (
+        typeof top === "number" &&
+        Number.isFinite(top) &&
+        top >= 0 &&
+        globalThis.navigator.userActivation?.isActive === true
+      ) {
+        globalThis.scrollTo({
+          top: Math.ceil(
+            globalThis.scrollY + frame.getBoundingClientRect().top + top,
+          ),
+        });
+      }
+      return;
+    }
+    if (data.type === "open-external") {
+      const rawHref = data.href;
+      if (typeof rawHref !== "string") {
+        return;
+      }
+      let href;
+      try {
+        const url = new URL(rawHref, document.baseURI);
+        if (url.protocol !== "https:") {
+          return;
+        }
+        href = url.href;
+      } catch {
+        return;
+      }
+      if (globalThis.navigator.userActivation?.isActive === true) {
+        const anchor = document.createElement("a");
+        anchor.href = href;
+        anchor.rel = "noopener noreferrer";
+        anchor.target = "_blank";
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+      }
+      return;
+    }
+    if (data.type === "follow-up") {
+      const prompt = data.prompt;
+      if (
+        typeof prompt !== "string" ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      const title = data.title;
+      globalThis.prompt(typeof title === "string" ? title : prompt, prompt);
+    }
+  });
+  channel.port1.start();
+  const srcdoc = frame.dataset.srcdoc;
+  if (srcdoc == null) {
+    return;
+  }
+  globalThis.addEventListener("resize", () => {
+    const height = Number.parseFloat(frame.style.height);
+    if (!isShare && (!Number.isFinite(height) || height <= viewportHeight)) {
+      frame.style.removeProperty("height");
+    }
+    viewportHeight = globalThis.innerHeight;
+    channel.port1.postMessage({ type: "measure" });
+  });
+  frame.addEventListener(
+    "load",
+    () => {
+      frame.contentWindow?.postMessage(
+        { type: "codex-visualization-initialize" },
+        "*",
+        [channel.port2],
+      );
+    },
+    { once: true },
+  );
+  // Match the trusted bootstrap element, not the same text in an authored title.
+  const frameHtml = srcdoc.replace(
+    '<script type="application/json" id="codex-visualization-widget-state">__CODEX_VISUALIZATION_WIDGET_STATE__<\/script>',
+    () =>
+      '<script type="application/json" id="codex-visualization-widget-state">' +
+      JSON.stringify(initialGlobals).replaceAll("<", "\\u003c") +
+      "<\/script>",
+  );
+  if (isShare && storage != null) {
+    // Fingerprint the rendered document, including restored widget state, without
+    // storing its content. This is a layout cache, not a security identity.
+    let hash = 5381;
+    for (let index = 0; index < frameHtml.length; index += 1) {
+      hash = (hash * 33 + frameHtml.charCodeAt(index)) % 4_294_967_296;
+    }
+    sizeFingerprint = hash.toString(36);
+    try {
+      const size = JSON.parse(storage.getItem(sizeStorageKey) ?? "null");
+      if (
+        size?.fingerprint === sizeFingerprint &&
+        size.width === frame.clientWidth &&
+        size.viewportHeight === globalThis.innerHeight &&
+        size.dark ===
+          globalThis.matchMedia("(prefers-color-scheme: dark)").matches &&
+        size.scale === globalThis.devicePixelRatio &&
+        typeof size.height === "number" &&
+        Number.isFinite(size.height) &&
+        size.height >= 0 &&
+        size.height <= 10_000
+      ) {
+        frame.style.height = size.height + "px";
+      }
+    } catch {
+      // Ignore missing or invalid cache entries and measure the live frame.
+    }
+  }
+  frame.srcdoc = frameHtml;
+  delete frame.dataset.srcdoc;
+})();
+</script>
+</body>
+</html>
